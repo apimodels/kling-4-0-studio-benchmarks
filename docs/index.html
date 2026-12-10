@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kling 4.0 Pay-As-You-Go vs Monthly Subscription Calculator &amp; 7 Open-Source Batch Video Pipelines (2026)</title>
+  <meta name="description" content="Interactive 2026 cost &amp; credit-expiry calculator comparing Kling consumer subscriptions (31-day credit wipeout) and $500 enterprise packs against $10 non-expiring pay-as-you-go Kling 4.0, Motion Control, Lip Sync &amp; 5-Min Avatar pipelines." />
+  <link rel="canonical" href="https://apimodels.github.io/kling-4-0-studio-benchmarks/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": "Kling 4.0 Pay-As-You-Go vs Monthly Subscription Expiry Calculator & 7 High-Consumption Batch Video Pipelines (2026)",
+        "datePublished": "2026-12-11",
+        "dateModified": "2026-12-11",
+        "author": {
+          "@type": "Organization",
+          "name": "APIMODELS",
+          "url": "https://apimodels.app"
+        },
+        "about": [
+          {"@type": "SoftwareApplication", "name": "Kling 4.0 Studio & Unified API on APIMODELS", "applicationCategory": "MultimediaApplication", "url": "https://apimodels.app/access/kling-api-pricing"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I use Kling 4.0, Motion Control, Lip Sync, and 5-minute AI Avatars without a monthly subscription or $500 enterprise pack?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. On APIMODELS (apimodels.app), one non-expiring prepaid USD balance ($0.20 trial credit, $10 minimum top-up, $0.00 charged on failed tasks) unlocks browser Playgrounds, Creator MCP Studio (/mcp), and REST API access across 25 Kling models: Kling 4.0 ($0.157/s 720p, $0.235/s 1080p), Kling 4.0 Flash ($0.094/s), Motion Control ($0.06-$0.15/s), Lip Sync ($0.067 per 5s with $0 face detection), and 300s Talking Avatars ($0.054-$0.11/s)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which open-source batch video tools integrate with Kling 4.0 out of the box?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "APIMODELS maintains turnkey open-source integrations for 7 high-consumption video workflows: Open WebUI Manifold Pipe, MoneyPrinterTurbo AI B-Roll, Toonflow AI Short-Drama Storyboard Canvas, Vercel AI SDK v7 generateVideo + Remotion React UGC Ads, Activepieces + Dify Shopify automation, SillyTavern Talking Video Avatars, and Creator MCP Studio."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --panel: #131722;
+      --border: #232a3b;
+      --text: #eef2ff;
+      --muted: #9aa4bf;
+      --accent: #f5ff60;
+      --green: #34d399;
+      --red: #f87171;
+      --blue: #60a5fa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 40px 20px 72px; }
+    .badge {
+      display: inline-block;
+      background: rgba(245, 255, 96, 0.12);
+      color: var(--accent);
+      border: 1px solid rgba(245, 255, 96, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+    }
+    h1 { font-size: clamp(26px, 4vw, 38px); line-height: 1.2; margin: 14px 0 12px; }
+    h2 { font-size: 22px; margin: 36px 0 14px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    p.lead { color: var(--muted); font-size: 16px; max-width: 840px; margin-bottom: 24px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .calc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+    }
+    .control { margin-bottom: 16px; }
+    .control label { display: flex; justify-content: space-between; font-size: 14px; font-weight: 600; margin-bottom: 6px; }
+    select, input[type="range"] { width: 100%; }
+    select {
+      background: #0b0d12;
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+    .card {
+      background: #0e121b;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+    }
+    .card.highlight { border-color: var(--accent); }
+    .card h3 { margin: 0 0 6px; font-size: 14px; color: var(--muted); font-weight: 600; }
+    .price { font-size: 26px; font-weight: 700; margin: 4px 0; }
+    .note { font-size: 12px; color: var(--muted); }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; background: var(--panel); border-radius: 10px; overflow: hidden; }
+    th, td { padding: 11px 13px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { background: #181e2c; color: var(--accent); font-weight: 600; }
+    .channel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 16px; margin-top: 16px; }
+    .channel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .channel h3 { margin: 0 0 6px; font-size: 16px; }
+    .channel p { margin: 0 0 10px; font-size: 13.5px; color: var(--muted); }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; font-size: 13px; font-weight: 600; }
+    .cta-bar { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0 6px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 14px;
+      background: var(--accent);
+      color: #0b0d12;
+    }
+    .btn.secondary { background: transparent; color: var(--text); border: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">2026 KLING 25-MODEL SUITE BENCHMARK &amp; COST CALCULATOR</span>
+    <h1>Kling 4.0 Pay-As-You-Go vs Monthly Subscription Expiry &amp; 7 Batch Video Pipelines</h1>
+    <p class="lead">
+      Compare annual total cost across consumer monthly Kling plans (where unused credits expire every 31 days), official $500+ enterprise resource packs, and <strong>APIMODELS</strong> non-expiring pay-as-you-go USD balance ($10 minimum top-up, $0.20 trial credit, $0.00 charged on failed tasks) across Web Playgrounds, Creator MCP Studio (<code>/mcp</code>), and REST API.
+    </p>
+
+    <div class="cta-bar">
+      <a class="btn" href="https://apimodels.app/access/kling-api-pricing">Full 25-Model Kling Pricing Hub</a>
+      <a class="btn secondary" href="https://apimodels.app/models/kling-4.0">Browser Playground (Zero Code)</a>
+      <a class="btn secondary" href="https://apimodels.app/mcp">Creator MCP Studio (/mcp)</a>
+      <a class="btn secondary" href="https://github.com/apimodels/kling-4-0-studio-benchmarks">GitHub Benchmark Repo</a>
+    </div>
+
+    <h2>1. Interactive Annual Cost &amp; Credit-Wipeout Calculator</h2>
+    <div class="calc-grid">
+      <div>
+        <div class="control">
+          <label><span>Kling Model Tier</span></label>
+          <select id="modelSelect">
+            <option value="0.094">kling-4.0-flash (720p Keyframes + Audio) — $0.094 / sec</option>
+            <option value="0.157" selected>kling-4.0 (720p Cinema + @subject) — $0.157 / sec</option>
+            <option value="0.235">kling-4.0 (1080p Master + @subject) — $0.235 / sec</option>
+            <option value="0.110">kling-3.0-turbo (720p Fast Batch) — $0.110 / sec</option>
+            <option value="0.060">kling-motion-control (720p Dance/Action Transfer) — $0.060 / sec</option>
+            <option value="0.054">kling-avatar (Up to 300s Talking Presenter Std) — $0.054 / sec</option>
+            <option value="0.0134">kling-lip-sync ($0.067 / 5s, $0 Face Detection) — $0.0134 / sec</option>
+          </select>
+        </div>
+        <div class="control">
+          <label><span>Active-Month Video Seconds Generated</span><span id="secVal">150s (30 × 5s clips)</span></label>
+          <input type="range" id="secRange" min="20" max="1000" step="10" value="150" />
+        </div>
+        <div class="control">
+          <label><span>Active Production Months per Year</span><span id="monthsVal">7 months (5 idle months)</span></label>
+          <input type="range" id="monthsRange" min="1" max="12" step="1" value="7" />
+        </div>
+        <p class="note">
+          Transparency note: On <code>kling-4.0</code> ($0.157/$0.235/s) and <code>kling-4.0-flash</code> ($0.094/s), APIMODELS matches official Kling global API per-second list rates without requiring a $500 upfront enterprise pack or AK/SK JWT signing. On <code>kling-lip-sync</code> ($0.067/5s vs $0.07/5s + $0 face detection) and <code>kling-avatar</code> ($0.054/s vs $0.056/s), APIMODELS sits below official unit rates.
+        </p>
+      </div>
+
+      <div class="cards">
+        <div class="card highlight">
+          <h3>APIMODELS Pay-As-You-Go (12-Mo Total)</h3>
+          <div class="price" id="paygTotal" style="color: var(--green);">$164.85</div>
+          <div class="note" id="paygNote">Zero wasted credits during 5 idle months. Balance never expires; $0.00 on failed tasks.</div>
+        </div>
+        <div class="card">
+          <h3>Consumer Monthly Sub Kept Active</h3>
+          <div class="price" id="subTotal" style="color: var(--red);">$444.00</div>
+          <div class="note" id="subNote">Includes 31-day credit expiry waste across idle/under-used months.</div>
+        </div>
+        <div class="card">
+          <h3>Official Direct Enterprise API Pack</h3>
+          <div class="price" id="packTotal" style="color: var(--blue);">$500.00 min</div>
+          <div class="note">Minimum upfront prepaid resource pack commitment + AK/SK JWT auth setup.</div>
+        </div>
+      </div>
+    </div>
+
+    <h2>2. Verified 2026 Kling Suite Pricing Matrix (Checked 2026-12-11)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Capability</th>
+          <th>Model ID</th>
+          <th>APIMODELS Unit Rate</th>
+          <th>Official API Reference</th>
+          <th>Zero-Code Playground</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Flagship Keyframes &amp; <code>@subject</code> / <code>@voice</code></td>
+          <td><code>kling-4.0</code></td>
+          <td><strong>$0.157 / s</strong> (720p) · <strong>$0.235 / s</strong> (1080p)</td>
+          <td>$0.157 / $0.235/s (Requires $500+ pack)</td>
+          <td><a href="https://apimodels.app/models/kling-4.0">Open Playground</a></td>
+        </tr>
+        <tr>
+          <td>Fast 9:16 Social &amp; Shorts Batch</td>
+          <td><code>kling-4.0-flash</code></td>
+          <td><strong>$0.094 / s</strong> ($0.47 per 5s clip)</td>
+          <td>$0.094/s (Requires $500+ pack)</td>
+          <td><a href="https://apimodels.app/models/kling-4.0-flash">Open Playground</a></td>
+        </tr>
+        <tr>
+          <td>Full-Body + Facial Motion Transfer (3–30s)</td>
+          <td><code>kling-motion-control</code> / <code>kling-3.0-motion-control</code></td>
+          <td><strong>$0.06 – $0.15 / s</strong></td>
+          <td>$0.07 – $0.168/s</td>
+          <td><a href="https://apimodels.app/models/kling-motion-control">Open Playground</a></td>
+        </tr>
+        <tr>
+          <td>Phoneme-Accurate Video Lip-Sync (2–60s)</td>
+          <td><code>kling-lip-sync</code></td>
+          <td><strong>$0.067 / 5s</strong> (<strong>$0</strong> face detection)</td>
+          <td>$0.07 / 5s + $0.007 face-detect call</td>
+          <td><a href="https://apimodels.app/models/kling-lip-sync">Open Playground</a></td>
+        </tr>
+        <tr>
+          <td>Up to 300s (5-Min) Talking Presenter Avatar</td>
+          <td><code>kling-avatar</code></td>
+          <td><strong>$0.054 / s</strong> (Std) · <strong>$0.11 / s</strong> (Pro 1080p)</td>
+          <td>$0.056 / $0.112/s</td>
+          <td><a href="https://apimodels.app/models/kling-avatar">Open Playground</a></td>
+        </tr>
+        <tr>
+          <td>Multi-Elements Video Object Swap / Delete</td>
+          <td><code>kling-multi-elements</code></td>
+          <td><strong>$0.40 / 5s</strong> (Std) · <strong>$0.67 / 5s</strong> (Pro)</td>
+          <td>Enterprise API pack</td>
+          <td><a href="https://apimodels.app/access/kling-api-pricing">View Specs</a></td>
+        </tr>
+        <tr>
+          <td>Custom Voice Enrollment &amp; Video-to-Audio</td>
+          <td><code>kling-custom-voice</code> · <code>kling-video-to-audio</code></td>
+          <td><strong>$0.007</strong> / voice · <strong>$0.044</strong> / clip</td>
+          <td>Enterprise API pack</td>
+          <td><a href="https://apimodels.app/access/kling-api-pricing">View Specs</a></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>3. Seven Turnkey High-Consumption Batch Video Channels (Open-Source)</h2>
+    <div class="channel-grid">
+      <div class="channel">
+        <h3>1. Open WebUI Team Video Workspace</h3>
+        <p>Self-hosted Manifold Pipe turning Open WebUI into a multi-seat studio for Kling 4.0, Motion Control, Lip Sync, and 5-minute Avatars with zero per-seat SaaS fees.</p>
+        <div class="links">
+          <a href="https://github.com/apimodels/openwebui-kling-video">GitHub Repo</a>
+          <a href="https://apimodels.app/blog/open-webui-kling-4-0-video-generation-setup">Setup Guide</a>
+        </div>
+      </div>
+      <div class="channel">
+        <h3>2. MoneyPrinterTurbo Generative 9:16 Shorts</h3>
+        <p>Replaces repetitive Pexels stock B-roll in 140k+ star MoneyPrinterTurbo with bespoke 9:16 Kling 4.0 Flash ($0.094/s) and $0.01/s draft clips.</p>
+        <div class="links">
+          <a href="https://github.com/apimodels/moneyprinterturbo-kling">Drop-In Repo</a>
+          <a href="https://github.com/harry0703/MoneyPrinterTurbo/pull/1902">Upstream PR #1902</a>
+          <a href="https://apimodels.app/blog/moneyprinterturbo-kling-ai-faceless-shorts-pipeline">Pipeline Guide</a>
+        </div>
+      </div>
+      <div class="channel">
+        <h3>3. Toonflow AI Short-Drama Infinite Canvas</h3>
+        <p>60-episode AI micro-drama storyboard provider (Bun VM verified v2.0.0) locking character turnarounds and voices across hundreds of sequential shots.</p>
+        <div class="links">
+          <a href="https://github.com/apimodels/toonflow-kling-provider">GitHub Provider</a>
+          <a href="https://apimodels.app/blog/ai-short-drama-kling-4-0-toonflow-storyboard-guide">60-Episode Guide</a>
+        </div>
+      </div>
+      <div class="channel">
+        <h3>4. Vercel AI SDK v7 + Remotion React UGC Ads</h3>
+        <p>Generate Kling 4.0 B-roll and talking avatars via <code>experimental_generateVideo</code>, then render 50+ localized React MP4 ad variants in Remotion.</p>
+        <div class="links">
+          <a href="https://github.com/apimodels/remotion-kling-starter">Remotion Starter + Skill</a>
+          <a href="https://github.com/apimodels/ai-sdk-provider">AI SDK Provider v0.3.0</a>
+          <a href="https://apimodels.app/blog/vercel-ai-sdk-remotion-kling-4-0-video-pipeline">Architecture Guide</a>
+        </div>
+      </div>
+      <div class="channel">
+        <h3>5. Activepieces &amp; Dify Shopify SKU Video Automation</h3>
+        <p>Turn every new Shopify product photo or Airtable row into a 9:16 motion reel + lip-synced presenter clip automatically.</p>
+        <div class="links">
+          <a href="https://github.com/apimodels/activepieces-piece-kling">Activepieces Piece</a>
+          <a href="https://apimodels.app/blog/automate-shopify-product-videos-kling-activepieces-dify">E-Commerce Guide</a>
+        </div>
+      </div>
+      <div class="channel">
+        <h3>6. SillyTavern Talking Video Avatar Extension</h3>
+        <p>1-click SillyTavern third-party extension animating static Character Cards into inline lip-synced Kling talking video replies.</p>
+        <div class="links">
+          <a href="https://github.com/apimodels/SillyTavern-Kling-Avatar">Extension Repo</a>
+          <a href="https://apimodels.app/blog/sillytavern-talking-video-avatar-kling-extension-guide">Install Guide</a>
+        </div>
+      </div>
+      <div class="channel">
+        <h3>7. No-Subscription Browser Studio &amp; Creator MCP</h3>
+        <p>Use Kling in the browser or inside Claude Desktop, Cherry Studio, and Cursor with permanent cloud character &amp; voice memory (<code>Creator Kit</code>).</p>
+        <div class="links">
+          <a href="https://apimodels.app/blog/use-kling-without-subscription-pay-as-you-go">Pay-As-You-Go Guide</a>
+          <a href="https://apimodels.app/mcp">Creator MCP (/mcp)</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const modelSelect = document.getElementById("modelSelect");
+    const secRange = document.getElementById("secRange");
+    const monthsRange = document.getElementById("monthsRange");
+    const secVal = document.getElementById("secVal");
+    const monthsVal = document.getElementById("monthsVal");
+    const paygTotal = document.getElementById("paygTotal");
+    const paygNote = document.getElementById("paygNote");
+    const subTotal = document.getElementById("subTotal");
+    const subNote = document.getElementById("subNote");
+    const packTotal = document.getElementById("packTotal");
+
+    function updateCalc() {
+      const rate = parseFloat(modelSelect.value);
+      const secs = parseInt(secRange.value, 10);
+      const activeMonths = parseInt(monthsRange.value, 10);
+      const idleMonths = 12 - activeMonths;
+      const clips = Math.round(secs / 5);
+
+      secVal.textContent = `${secs}s (~${clips} × 5s clips / active mo)`;
+      monthsVal.textContent = `${activeMonths} active mo (${idleMonths} idle mo)`;
+
+      const monthlyPayg = secs * rate;
+      const annualPayg = monthlyPayg * activeMonths;
+
+      // Consumer subscription tier needed to cover monthlyPayg worth of output without running dry mid-batch
+      let subMonthly = 10;
+      let tierName = "Standard ($10/mo)";
+      if (monthlyPayg > 15 && monthlyPayg <= 45) { subMonthly = 37; tierName = "Pro ($37/mo)"; }
+      else if (monthlyPayg > 45 && monthlyPayg <= 110) { subMonthly = 92; tierName = "Premier ($92/mo)"; }
+      else if (monthlyPayg > 110) { subMonthly = Math.max(180, Math.ceil(monthlyPayg / 180) * 180); tierName = `Ultra ($180/mo+)`; }
+
+      const annualSub = subMonthly * 12;
+      const enterpriseMin = Math.max(500, annualPayg);
+
+      paygTotal.textContent = `$${annualPayg.toFixed(2)}`;
+      paygNote.textContent = `$${monthlyPayg.toFixed(2)}/active mo × ${activeMonths} mo. $0 wasted in ${idleMonths} idle months; balance never expires.`;
+      subTotal.textContent = `$${annualSub.toFixed(2)}`;
+      subNote.textContent = `${tierName} × 12 mo. Unused monthly credits wipe out every 31 days.`;
+      packTotal.textContent = annualPayg > 500 ? `$${enterpriseMin.toFixed(2)}` : `$500.00 min`;
+    }
+
+    modelSelect.addEventListener("change", updateCalc);
+    secRange.addEventListener("input", updateCalc);
+    monthsRange.addEventListener("input", updateCalc);
+    updateCalc();
+  </script>
+</body>
+</html>
