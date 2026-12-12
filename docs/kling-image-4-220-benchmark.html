@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kling Image 4.0 & Long Image 4.0 — 220 Scenarios Live API Benchmark Gallery | APIMODELS</title>
+  <meta name="description" content="Exhaustive 220-scenario live production API benchmark of Kling Image 4.0 (2K/4K/8K, @image_1..10, elements, series) and Kling Image 4.0 Long Image (up to 2048x43056 88MP) via APIMODELS." />
+  <style>
+    :root { --bg: #0b0d12; --card: #131722; --border: #232a3b; --text: #eef2ff; --muted: #94a3b8; --accent: #6366f1; --ok: #10b981; --warn: #f59e0b; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+    header { padding: 36px 24px 24px; max-width: 1440px; margin: 0 auto; border-bottom: 1px solid var(--border); }
+    .badge { display: inline-block; background: rgba(99,102,241,0.16); color: #a5b4fc; border: 1px solid rgba(99,102,241,0.4); border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 600; }
+    h1 { margin: 12px 0 8px; font-size: clamp(24px, 3.2vw, 38px); letter-spacing: -0.02em; }
+    .sub { color: var(--muted); max-width: 960px; margin: 0 0 18px; font-size: 15px; }
+    .stats { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
+    .stat { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px; min-width: 160px; }
+    .stat b { display: block; font-size: 22px; color: #fff; }
+    .stat span { font-size: 12px; color: var(--muted); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .btn { display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; border-radius: 9px; font-weight: 600; font-size: 13px; text-decoration: none; border: 1px solid var(--border); color: var(--text); background: var(--card); cursor: pointer; }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .controls { max-width: 1440px; margin: 0 auto; padding: 18px 24px; position: sticky; top: 0; background: rgba(11,13,18,0.92); backdrop-filter: blur(10px); z-index: 20; border-bottom: 1px solid var(--border); }
+    .search-bar { display: flex; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
+    input[type="search"] { flex: 1; min-width: 240px; background: var(--card); border: 1px solid var(--border); color: var(--text); padding: 10px 14px; border-radius: 9px; font-size: 14px; }
+    .pills { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
+    .pill { white-space: nowrap; background: var(--card); border: 1px solid var(--border); color: var(--muted); border-radius: 999px; padding: 5px 12px; font-size: 12px; cursor: pointer; }
+    .pill.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    main { max-width: 1440px; margin: 0 auto; padding: 24px; display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; cursor: pointer; transition: transform .15s, border-color .15s; }
+    .card:hover { transform: translateY(-2px); border-color: #4f46e5; }
+    .thumb { aspect-ratio: 4/3; width: 100%; background: #090b10; display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative; }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .thumb .guard { padding: 16px; text-align: center; font-size: 12px; color: #a5b4fc; }
+    .tag-top { position: absolute; top: 8px; left: 8px; background: rgba(11,13,18,0.82); padding: 2px 8px; border-radius: 6px; font-size: 11px; font-weight: 700; border: 1px solid rgba(255,255,255,0.12); }
+    .tag-res { position: absolute; bottom: 8px; right: 8px; background: rgba(11,13,18,0.84); padding: 2px 8px; border-radius: 6px; font-size: 11px; color: #cbd5e1; }
+    .body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .cat-line { font-size: 11px; color: #818cf8; font-weight: 600; }
+    .title { font-size: 14px; font-weight: 700; color: #fff; }
+    .prompt-snip { font-size: 12px; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .meta { margin-top: auto; padding-top: 8px; display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); border-top: 1px solid rgba(255,255,255,0.06); }
+    .ok { color: var(--ok); font-weight: 600; }
+    .fail { color: var(--warn); font-weight: 600; }
+    dialog { max-width: 980px; width: 94vw; background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 16px; padding: 0; }
+    dialog::backdrop { background: rgba(0,0,0,0.78); }
+    .modal-inner { padding: 20px; max-height: 88vh; overflow-y: auto; }
+    .modal-img { width: 100%; max-height: 58vh; object-fit: contain; background: #07090d; border-radius: 10px; }
+    pre { background: #090b10; border: 1px solid var(--border); border-radius: 10px; padding: 12px; overflow-x: auto; font-size: 12px; color: #cbd5e1; white-space: pre-wrap; word-break: break-word; }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="badge">LIVE PRODUCTION API BENCHMARK · 22 CATEGORIES × 10 SCENARIOS</span>
+    <h1>Kling Image 4.0 &amp; Long Image 4.0 — 220 Scenarios Visual Benchmark</h1>
+    <p class="sub">220 distinct real-world prompts &amp; API contracts executed live on <code>https://api.apimodels.app/v1/images/generations</code> covering 2K/4K/8K (67.1MP lossless PNG), @image_1..@image_10 multi-reference, named multi-angle <code>elements</code>, coherent <code>series</code> storyboards, and <code>kling-image-4.0-long</code> up to 2048×43,056 (88.18MP).</p>
+    <div class="stats">
+      <div class="stat"><b>219 / 220</b><span>Overall Pass Rate (99.55%)</span></div>
+      <div class="stat"><b>250 Images</b><span>Generated Across 210 Visual Runs</span></div>
+      <div class="stat"><b>32.1s / 44.6s</b><span>2K T2I Worker p50 / Client E2E p50</span></div>
+      <div class="stat"><b>8192×8192</b><span>True 8K PNG (67.11 MP)</span></div>
+      <div class="stat"><b>2048×43,056</b><span>Max Long Image (88.18 MP)</span></div>
+    </div>
+    <div class="cta-row">
+      <a class="btn primary" href="https://apimodels.app/models/kling-image-4.0" target="_blank" rel="noopener">Try Kling Image 4.0 API ($0.20 Free Trial) →</a>
+      <a class="btn" href="https://apimodels.app/docs/kling-image-4-0" target="_blank" rel="noopener">API Documentation</a>
+      <a class="btn" href="./kling-image-4-220-results.json" target="_blank" rel="noopener">Download Raw 220 JSON</a>
+      <a class="btn" href="./index.html">← Kling 4.0 Studio Hub</a>
+    </div>
+  </header>
+  <div class="controls">
+    <div class="search-bar">
+      <input type="search" id="q" placeholder="Search 220 scenarios by ID (S001..S220), prompt keyword, 8K, series, elements, long..." />
+    </div>
+    <div class="pills" id="pills"></div>
+  </div>
+  <main id="grid"></main>
+  <dialog id="dlg"><div class="modal-inner" id="dlgBody"></div></dialog>
+  <script>
+    let DATA = [];
+    let activeCat = "ALL";
+    async function init() {
+      const res = await fetch("./kling-image-4-220-results.json");
+      const json = await res.json();
+      DATA = json.results;
+      const cats = [["ALL", "All 220"]];
+      const seen = new Set();
+      for (const r of DATA) {
+        if (!seen.has(r.catId)) { seen.add(r.catId); cats.push([r.catId, r.catId + " " + r.catNameZh]); }
+      }
+      const pills = document.getElementById("pills");
+      pills.innerHTML = cats.map(([id, label]) => `<button class="pill ${id===activeCat?"active":""}" data-cat="${id}">${label}</button>`).join("");
+      pills.addEventListener("click", e => {
+        const btn = e.target.closest(".pill");
+        if (!btn) return;
+        activeCat = btn.dataset.cat;
+        document.querySelectorAll(".pill").forEach(p => p.classList.toggle("active", p.dataset.cat === activeCat));
+        render();
+      });
+      document.getElementById("q").addEventListener("input", render);
+      render();
+    }
+    function render() {
+      const q = document.getElementById("q").value.trim().toLowerCase();
+      const list = DATA.filter(r => {
+        if (activeCat !== "ALL" && r.catId !== activeCat) return false;
+        if (!q) return true;
+        return JSON.stringify([r.id, r.catId, r.catNameZh, r.catNameEn, r.titleZh, r.titleEn, r.model, r.request]).toLowerCase().includes(q);
+      });
+      const grid = document.getElementById("grid");
+      grid.innerHTML = list.map(r => {
+        const dim = r.width && r.height ? `${r.width}×${r.height} ${(r.format||"").toUpperCase()}` : (r.expectHttp === 400 ? "HTTP 400 Guardrail" : r.outcome);
+        const media = r.cardR2Url
+          ? `<img loading="lazy" src="${r.cardR2Url}" alt="${r.id} ${r.titleZh}" />`
+          : `<div class="guard"><b>${r.expectHttp === 400 ? "🛡️ HTTP 400 Contract Guard ($0 Billed)" : "⏱️ Worker 720s Timeout"}</b><br/>${r.titleZh}</div>`;
+        return `<article class="card" data-id="${r.id}">
+          <div class="thumb">${media}<span class="tag-top">${r.id} · ${r.model.replace("kling-image-","")}</span><span class="tag-res">${dim}${r.outputCount>1?" ×"+r.outputCount:""}</span></div>
+          <div class="body">
+            <div class="cat-line">${r.catId} · ${r.catNameZh}</div>
+            <div class="title">${r.titleZh}</div>
+            <div class="prompt-snip">${(r.request && r.request.prompt) ? r.request.prompt.replace(/</g,"&lt;") : "(Empty prompt guardrail test)"}</div>
+            <div class="meta"><span class="${r.outcome==="PASS"?"ok":"fail"}">${r.outcome}</span><span>${r.latencySec != null ? r.latencySec + "s" : "-"}</span></div>
+          </div>
+        </article>`;
+      }).join("");
+      grid.querySelectorAll(".card").forEach(c => c.addEventListener("click", () => openModal(c.dataset.id)));
+    }
+    function openModal(id) {
+      const r = DATA.find(x => x.id === id);
+      if (!r) return;
+      const dlg = document.getElementById("dlg");
+      const reqJson = JSON.stringify({ model: r.model, ...r.request }, null, 2).replace(/</g,"&lt;");
+      document.getElementById("dlgBody").innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;">
+          <div><div class="cat-line">${r.id} · ${r.catId} ${r.catNameZh} (${r.catNameEn})</div><h2 style="margin:4px 0 0;font-size:20px;">${r.titleZh} — ${r.titleEn}</h2></div>
+          <button class="btn" onclick="document.getElementById(dlg).close()">✕ Close</button>
+        </div>
+        ${r.cardR2Url ? `<img class="modal-img" src="${r.cardR2Url}" alt="${r.id}" />` : ""}
+        <div style="display:flex;flex-wrap:wrap;gap:12px;margin:12px 0;font-size:13px;color:#cbd5e1;">
+          <span><b>Outcome:</b> ${r.outcome} (HTTP ${r.httpStatus})</span>
+          <span><b>Worker Latency:</b> ${r.latencySec ?? "-"}s (E2E: ${r.e2eLatencySec ?? "-"}s)</span>
+          <span><b>Dimensions:</b> ${r.width ? r.width+"×"+r.height+" ("+r.megapixels+" MP "+(r.format||"").toUpperCase()+")" : "N/A"}</span>
+          <span><b>Images:</b> ${r.outputCount}</span>
+        </div>
+        <h4 style="margin:12px 0 6px;">Exact API Request Payload (<code>POST https://api.apimodels.app/v1/images/generations</code>)</h4>
+        <pre>${reqJson}</pre>
+      `;
+      dlg.showModal();
+    }
+    init();
+  </script>
+</body>
+</html>
