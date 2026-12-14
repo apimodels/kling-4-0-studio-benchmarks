@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kling 4.5 Preview API Benchmark &amp; 480p-to-1080p Batch Cost Calculator (2026)</title>
+  <meta name="description" content="Interactive batch cost calculator and ffprobe production stream audit for Kling 4.5 Preview API (kling-4.5-preview): 3-45s shots, $0.065/s 480p Sample Mode, 51s draft_task_id 1080p promotion ($0.25/s), and 52k-char storyboards." />
+  <link rel="canonical" href="https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-preview-benchmark.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": "Kling 4.5 Preview API Production Benchmark: 45s Single-Shot Cinema & $0.065/s 480p-to-1080p (draft_task_id) Pipeline",
+        "datePublished": "2026-12-15",
+        "dateModified": "2026-12-15",
+        "author": { "@type": "Organization", "name": "APIMODELS", "url": "https://apimodels.app" },
+        "publisher": { "@type": "Organization", "name": "APIMODELS", "url": "https://apimodels.app" },
+        "about": { "@type": "SoftwareApplication", "name": "Kling 4.5 Preview API", "applicationCategory": "MultimediaApplication" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How much does Kling 4.5 Preview API cost per second?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "$0.065 per output second in 480p Sample Mode and $0.25 per output second in 1080p Final Mode or 14-day draft_task_id 480p-to-1080p promotion, including native 44.1 kHz stereo lip-synced dialogue and spatial SFX. Failed jobs bill $0.00."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does draft_task_id re-roll the motion when upgrading 480p to 1080p?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. In ffprobe production verification (tasks cmxnhmqwy00a1oa01xhi237jm -> cmxnhx7vz00hvni01hzgzus2o), upgrading a 3.041995-second 848x480 sample (2.22 Mbps) via draft_task_id completed in 51 seconds and produced an 1888x1072 master at 7.58 Mbps (3.41x bitrate) with the exact same 3.041995-second frame-locked duration."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg: #0b0d10; --card: #141820; --border: #252b38; --accent: #f5ff60; --text: #eef1f6; --muted: #9aa3b2; --ok: #4ade80; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 36px 20px 64px; }
+    .badge { display: inline-block; background: rgba(245,255,96,0.14); color: var(--accent); border: 1px solid rgba(245,255,96,0.35); border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 600; letter-spacing: 0.03em; }
+    h1 { font-size: clamp(26px, 4vw, 38px); line-height: 1.2; margin: 14px 0 12px; }
+    h2 { font-size: 22px; margin: 36px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    p.lead { color: var(--muted); font-size: 16px; margin-bottom: 24px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .btn { display: inline-block; padding: 10px 18px; border-radius: 10px; font-weight: 600; font-size: 14px; }
+    .btn-primary { background: var(--accent); color: #0b0d10; }
+    .btn-sec { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; margin-bottom: 22px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 16px; }
+    .stat { background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
+    .stat-label { font-size: 12px; color: var(--muted); }
+    .stat-val { font-size: 24px; font-weight: 700; margin-top: 4px; color: var(--accent); }
+    .stat-ok { color: var(--ok); }
+    label { display: block; font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+    input[type="range"] { width: 100%; accent-color: var(--accent); }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 10px; }
+    th, td { text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; background: rgba(255,255,255,0.02); }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: rgba(255,255,255,0.07); padding: 2px 6px; border-radius: 5px; font-size: 13px; }
+    pre { background: #090b0e; border: 1px solid var(--border); border-radius: 10px; padding: 16px; overflow-x: auto; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">VERIFIED PRODUCTION BENCHMARK · 2026-12-15</span>
+    <h1>Kling 4.5 Preview API: 45s Single-Shot Cinema &amp; $0.065/s Sample-to-1080p Batch Calculator</h1>
+    <p class="lead">
+      Interactive multi-take budget calculator and <code>ffprobe</code> container audit for <code>kling-4.5-preview</code> on
+      <a href="https://apimodels.app/models/kling-4.5-preview">APIMODELS</a> — comparing direct 1080p storyboard rolls against the native
+      <strong>480p Sample Mode ($0.065/s) &rarr; 14-day <code>draft_task_id</code> 1080p Master ($0.25/s) &rarr; FlashVSR 4K</strong> pipeline.
+    </p>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://apimodels.app/models/kling-4.5-preview">Open Kling 4.5 Preview Playground</a>
+      <a class="btn btn-sec" href="https://apimodels.app/docs/kling-4-5-preview">API Reference (/docs/kling-4-5-preview)</a>
+      <a class="btn btn-sec" href="https://apimodels.app/blog/kling-4-5-preview-45s-sample-to-1080p-4k-api-guide">Full ffprobe Engineering Guide</a>
+      <a class="btn btn-sec" href="./index.html">&larr; All Kling 26-Model Suite Benchmarks</a>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:0">Interactive Sample-First Batch Cost Calculator</h2>
+      <div class="grid-3">
+        <div>
+          <label>Scenes in Campaign / Episode: <strong id="v-scenes">12</strong></label>
+          <input id="in-scenes" type="range" min="1" max="60" value="12" />
+        </div>
+        <div>
+          <label>Duration per Scene (3–45s): <strong id="v-sec">15</strong>s</label>
+          <input id="in-sec" type="range" min="3" max="45" value="15" />
+        </div>
+        <div>
+          <label>Exploratory Takes Rolled per Scene: <strong id="v-takes">10</strong></label>
+          <input id="in-takes" type="range" min="2" max="20" value="10" />
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="stat">
+          <div class="stat-label">Direct 1080p All Takes ($0.25/s)</div>
+          <div class="stat-val" id="out-direct" style="color:#f87171">$450.00</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">480p Samples ($0.065/s) + 1 Winning 1080p Master/Scene</div>
+          <div class="stat-val" id="out-sample">$162.00</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Compute Budget Saved</div>
+          <div class="stat-val stat-ok" id="out-save">$288.00 (-64.0%)</div>
+        </div>
+      </div>
+    </div>
+
+    <h2>First-Hand Production Benchmark (<code>ffprobe</code> Audit, Dec 15, 2026)</h2>
+    <div class="card" style="overflow-x:auto">
+      <table>
+        <thead>
+          <tr>
+            <th>Task ID</th>
+            <th>Mode &amp; Payload</th>
+            <th>Turnaround</th>
+            <th>Video Stream (ffprobe)</th>
+            <th>Audio Stream</th>
+            <th>List Cost</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>cmxnhmqwy00a1oa01xhi237jm</code></td>
+            <td><strong>480p Sample T2V</strong> (3s, 16:9, espresso crema pour)</td>
+            <td>~75–115 s</td>
+            <td>H.264 <code>848x480</code> @ 24 fps · <code>2.22 Mbps</code> · <code>3.041995 s</code></td>
+            <td>AAC 44.1 kHz Stereo</td>
+            <td><strong>$0.195</strong></td>
+          </tr>
+          <tr>
+            <td><code>cmxnhx7vz00hvni01hzgzus2o</code></td>
+            <td><strong>Draft &rarr; 1080p Upgrade</strong> (<code>draft_task_id</code>)</td>
+            <td><strong>51 s</strong></td>
+            <td>H.264 <code>1888x1072</code> @ 24 fps · <strong><code>7.58 Mbps</code> (3.41x)</strong> · <strong><code>3.041995 s</code></strong></td>
+            <td>AAC 44.1 kHz Stereo</td>
+            <td><strong>$0.750</strong></td>
+          </tr>
+          <tr>
+            <td><code>cmxnhv8yh006xni01j0y7mggh</code></td>
+            <td><strong>10s 3-Cut Storyboard</strong> (360&deg; crystal perfume + unboxing + dialogue)</td>
+            <td><strong>93 s</strong></td>
+            <td>H.264 <code>848x480</code> @ 24 fps · <code>3.96 Mbps</code> · <code>10.041667 s</code></td>
+            <td>AAC 44.1 kHz Stereo</td>
+            <td><strong>$0.650</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Quickstart: 480p Sample &rarr; 1080p <code>draft_task_id</code> Promotion</h2>
+    <pre><code>curl -X POST https://api.apimodels.app/v1/video/generations \
+  -H "Authorization: Bearer $APIMODELS_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "kling-4.5-preview",
+    "resolution": "480p",
+    "duration": 15,
+    "aspect_ratio": "16:9",
+    "prompt": "[00:00-00:05] 360-degree macro orbit around a brushed titanium watch on wet slate. [00:05-00:15] Creator unboxes the clasp with a tactile click and says: \"Forty-five seconds, one unbroken take.\""
+  }'
+
+# Within 14 days, promote the approved 480p taskId to a frame-locked 1080p master ($0.25/s):
+curl -X POST https://api.apimodels.app/v1/video/generations \
+  -H "Authorization: Bearer $APIMODELS_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{ "model": "kling-4.5-preview", "draft_task_id": "YOUR_480P_TASK_ID" }'</code></pre>
+  </div>
+
+  <script>
+    const elScenes = document.getElementById('in-scenes');
+    const elSec = document.getElementById('in-sec');
+    const elTakes = document.getElementById('in-takes');
+    function recalc() {
+      const scenes = Number(elScenes.value);
+      const sec = Number(elSec.value);
+      const takes = Number(elTakes.value);
+      document.getElementById('v-scenes').textContent = scenes;
+      document.getElementById('v-sec').textContent = sec;
+      document.getElementById('v-takes').textContent = takes;
+      const direct = scenes * takes * sec * 0.25;
+      const sample = scenes * (takes * sec * 0.065 + 1 * sec * 0.25);
+      const saved = direct - sample;
+      const pct = direct > 0 ? ((saved / direct) * 100).toFixed(1) : '0.0';
+      document.getElementById('out-direct').textContent = '$' + direct.toFixed(2);
+      document.getElementById('out-sample').textContent = '$' + sample.toFixed(2);
+      document.getElementById('out-save').textContent = '$' + saved.toFixed(2) + ' (-' + pct + '%)';
+    }
+    [elScenes, elSec, elTakes].forEach(el => el.addEventListener('input', recalc));
+    recalc();
+  </script>
+</body>
+</html>

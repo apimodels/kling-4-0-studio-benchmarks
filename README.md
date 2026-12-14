@@ -1,14 +1,16 @@
-# Kling 4.0 Studio Benchmarks, Pay-As-You-Go Cost Calculator & 7 Batch Video Pipelines (2026)
+# Kling 4.5 Preview & Kling 4.0 Studio Benchmarks, Pay-As-You-Go Cost Calculator & 7 Batch Video Pipelines (2026)
 
 [![Interactive Cost Calculator](https://img.shields.io/badge/Interactive%20Calculator-GitHub%20Pages-F5FF60)](https://apimodels.github.io/kling-4-0-studio-benchmarks/)
-[![Kling 25-Model Pricing Hub](https://img.shields.io/badge/Pricing%20Hub-apimodels.app-blue)](https://apimodels.app/access/kling-api-pricing)
+[![Kling 4.5 Sample Calculator](https://img.shields.io/badge/Kling%204.5%20Preview-$0.065%2Fs%20Sample%20Calc-brightgreen)](https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-preview-benchmark.html)
+[![Kling 26-Model Pricing Hub](https://img.shields.io/badge/Pricing%20Hub-apimodels.app-blue)](https://apimodels.app/access/kling-api-pricing)
 [![Creator MCP Studio](https://img.shields.io/badge/Creator%20MCP-apimodels.app%2Fmcp-purple)](https://apimodels.app/mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
 > **Languages:** **English** · [日本語](./README.ja.md) · [Português (BR)](./README.pt-BR.md) · [简体中文](./README.zh-CN.md)  
+> **NEW (2026-12-15) — Kling 4.5 Preview 45s Sample-to-1080p Batch Calculator & `ffprobe` Audit:** **[kling-4-5-preview-benchmark.html](https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-preview-benchmark.html)**  
 > **Live Interactive Credit-Expiry & Batch Episode Calculator:** **[apimodels.github.io/kling-4-0-studio-benchmarks](https://apimodels.github.io/kling-4-0-studio-benchmarks/)**
 
-Open-source unit economics benchmarks, zero-dependency Python runners, and **7 turnkey high-consumption video production pipelines** for the **25-model Kling suite** (`kling-4.0`, `kling-4.0-flash`, `kling-3.0-turbo`, `kling-motion-control`, `kling-lip-sync`, `kling-avatar`, `kling-multi-elements`, `kling-custom-voice`, `kling-video-to-audio`, and `kling-image-4.0`) on **[APIMODELS](https://apimodels.app)**.
+Open-source unit economics benchmarks, zero-dependency Python runners, and **7 turnkey high-consumption video production pipelines** for the **26-model Kling suite** (`kling-4.5-preview`, `kling-4.0`, `kling-4.0-flash`, `kling-3.0-turbo`, `kling-motion-control`, `kling-lip-sync`, `kling-avatar`, `kling-multi-elements`, `kling-custom-voice`, `kling-video-to-audio`, and `kling-image-4.0`) on **[APIMODELS](https://apimodels.app)**.
 
 ---
 
@@ -24,10 +26,11 @@ Open-source unit economics benchmarks, zero-dependency Python runners, and **7 t
 
 ---
 
-## 25-Model Kling Suite Pricing Reference (Checked `2026-12-11`)
+## 26-Model Kling Suite Pricing Reference (Checked `2026-12-15`)
 
 | Production Workflow | Model ID | APIMODELS Rate | Key Specs | Zero-Code Playground |
 |---|---|---:|---|---|
+| **45s Single-Shot Cinema & Sample-to-1080p** | `kling-4.5-preview` | **`$0.065 / s`** (480p Sample) · **`$0.25 / s`** (1080p) | 3–45s or `auto`, 52k-char scripts, first/last frame, 14-day `draft_task_id` -> 1080p (51s) | [apimodels.app/models/kling-4.5-preview](https://apimodels.app/models/kling-4.5-preview) |
 | **Cinema Keyframes & `@subject` / `@voice`** | `kling-4.0` | **`$0.157 / s`** (720p) · **`$0.235 / s`** (1080p) | Start-middle-end keyframes, multi-shot narrative, native audio | [apimodels.app/models/kling-4.0](https://apimodels.app/models/kling-4.0) |
 | **Fast 9:16 Social & Shorts Batch** | `kling-4.0-flash` | **`$0.094 / s`** (`$0.47` / 5s) | High-speed 720p keyframes & character consistency | [apimodels.app/models/kling-4.0-flash](https://apimodels.app/models/kling-4.0-flash) |
 | **High-Throughput Turbo Batch** | `kling-3.0-turbo` | **`$0.11 / s`** (720p) · **`$0.133 / s`** (1080p) | Fast I2V/T2V commercial clips | [apimodels.app/access/kling-api-pricing](https://apimodels.app/access/kling-api-pricing) |
@@ -64,6 +67,6 @@ Beyond standard `n8n` and `ComfyUI` nodes, we maintain dedicated open-source int
 
 ```bash
 export APIMODELS_API_KEY="sk-your-key"
+python3 starter/kling_4_5_preview_sample_to_1080p.py dry-run
 python3 starter/kling_4_0_suite_quickstart.py dry-run
-python3 starter/kling_4_0_suite_quickstart.py kling_4_0_flash
 ```
