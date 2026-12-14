@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>227 Kling 4.5 Preview Prompts &amp; X Video Resource (Open Dataset) — APIMODELS</title>
+  <meta name="description" content="Searchable open-source dataset of 227 deduplicated Kling 4.5 Preview video cases from X creators across 7 categories: 45s multi-cut storyboards, cinema VFX, anime, dialogue, commercial ads, I2V, and benchmarks. Download prompts.json (CC BY 4.0)." />
+  <link rel="canonical" href="https://apimodels.app/kling-4-5-prompts" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Dataset", "name": "Kling 4.5 Preview Open Prompt & X Video Dataset (227 Cases)", "description": "227 deduplicated Kling 4.5 Preview video cases curated from X creators across 7 categories (39 verbatim prompts, 32 workflow breakdowns, 156 verified showcases).", "url": "https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-prompts/", "sameAs": "https://apimodels.app/kling-4-5-prompts", "license": "https://creativecommons.org/licenses/by/4.0/", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "creator": {"@type": "Organization", "name": "APIMODELS", "url": "https://apimodels.app"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-prompts/prompts.json"}]}, {"@type": "CollectionPage", "name": "227 Kling 4.5 Preview Prompts & X Video Examples", "url": "https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-prompts/", "isPartOf": {"@type": "WebSite", "name": "APIMODELS Benchmarks", "url": "https://apimodels.app"}}]}</script>
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --card: #131722;
+      --border: #232a3b;
+      --text: #e8edf7;
+      --muted: #98a4be;
+      --accent: #38bdf8;
+      --accent2: #818cf8;
+      --green: #34d399;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1280px; margin: 0 auto; padding: 28px 20px 64px; }
+    header {
+      border: 1px solid var(--border);
+      background: linear-gradient(135deg, rgba(56,189,248,0.10), rgba(129,140,248,0.08));
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(1.55rem, 2.8vw, 2.25rem); letter-spacing: -0.02em; }
+    .lead { color: var(--muted); max-width: 900px; margin: 0 0 18px; font-size: 0.98rem; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 9px 15px; border-radius: 9px; font-size: 0.9rem; font-weight: 600;
+      border: 1px solid var(--border); background: var(--card); color: var(--text);
+      cursor: pointer;
+    }
+    .btn.primary { background: var(--accent); color: #06101b; border-color: var(--accent); }
+    .btn:hover { opacity: 0.92; text-decoration: none; }
+    .stats {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px; margin-top: 14px;
+    }
+    .stat {
+      background: rgba(11,13,18,0.65); border: 1px solid var(--border);
+      border-radius: 10px; padding: 11px 14px;
+    }
+    .stat b { display: block; font-size: 1.25rem; color: #fff; }
+    .stat span { font-size: 0.8rem; color: var(--muted); }
+    .controls {
+      display: flex; flex-direction: column; gap: 12px; margin-bottom: 22px;
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px;
+    }
+    .search-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .search-row input, .search-row select {
+      background: var(--bg); color: var(--text); border: 1px solid var(--border);
+      border-radius: 9px; padding: 9px 12px; font-size: 0.92rem;
+    }
+    .search-row input { flex: 1 1 260px; }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill {
+      padding: 6px 12px; border-radius: 999px; font-size: 0.82rem;
+      border: 1px solid var(--border); background: var(--bg); color: var(--muted);
+      cursor: pointer;
+    }
+    .pill.active { background: var(--accent); color: #06101b; border-color: var(--accent); font-weight: 600; }
+    .meta-bar { color: var(--muted); font-size: 0.88rem; margin-bottom: 14px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      overflow: hidden; display: flex; flex-direction: column;
+    }
+    .media {
+      position: relative; background: #05070b; aspect-ratio: 16 / 9; overflow: hidden;
+      display: flex; align-items: center; justify-content: center; cursor: pointer;
+    }
+    .media img, .media video { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .play-badge {
+      position: absolute; bottom: 10px; right: 10px;
+      background: rgba(6,16,27,0.85); color: #fff; border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 999px; padding: 4px 10px; font-size: 0.78rem; font-weight: 600;
+    }
+    .body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; font-size: 0.74rem; }
+    .badge {
+      padding: 2px 8px; border-radius: 6px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--muted);
+    }
+    .badge.orig { border-color: rgba(52,211,153,0.45); color: var(--green); }
+    .badge.method { border-color: rgba(56,189,248,0.45); color: var(--accent); }
+    .title { font-size: 0.96rem; font-weight: 600; margin: 0; color: #fff; }
+    .prompt {
+      margin: 0; font-size: 0.85rem; color: #cbd5e1;
+      white-space: pre-wrap; word-break: break-word;
+      max-height: 150px; overflow-y: auto;
+      background: rgba(11,13,18,0.65); border: 1px solid var(--border);
+      border-radius: 8px; padding: 10px;
+    }
+    .card-foot {
+      margin-top: auto; display: flex; align-items: center; justify-content: space-between;
+      gap: 8px; font-size: 0.8rem; color: var(--muted); padding-top: 4px;
+    }
+    .copy-btn {
+      padding: 5px 10px; border-radius: 7px; font-size: 0.78rem; font-weight: 600;
+      border: 1px solid var(--border); background: var(--bg); color: var(--text); cursor: pointer;
+    }
+    .copy-btn:hover { border-color: var(--accent); color: var(--accent); }
+    footer {
+      margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border);
+      color: var(--muted); font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>227 Kling 4.5 Preview Prompts &amp; X Video Resource</h1>
+      <p class="lead">
+        Open-source curated collection of <strong>227</strong> deduplicated Kling 4.5 Preview video cases harvested from X (Twitter) creators across EN, JA, ZH, and KO — including <strong>39</strong> verbatim creator prompts, <strong>32</strong> workflow breakdowns, and <strong>156</strong> real generation showcases. Run any prompt via APIMODELS unified API: <strong>$0.065/s</strong> (480p Sample) and <strong>$0.25/s</strong> (1080p Final &amp; 14-day <code>draft_task_id</code> upgrade, $0.00 on failed tasks).
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="https://apimodels.app/kling-4-5-prompts">Open Full Multilingual Gallery on apimodels.app</a>
+        <a class="btn" href="https://apimodels.app/models/kling-4.5-preview">Try Kling 4.5 Playground</a>
+        <a class="btn" href="https://apimodels.app/docs/kling-4-5-preview">API Docs</a>
+        <a class="btn" href="./prompts.json" download>Download prompts.json (227 cases)</a>
+        <a class="btn" href="https://github.com/apimodels/kling-4-0-studio-benchmarks/tree/main/kling-4-5-prompts">GitHub Markdown &amp; Python Starter</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>227</b><span>Deduplicated X MP4 Cases</span></div>
+        <div class="stat"><b>39</b><span>Verbatim Creator Prompts</span></div>
+        <div class="stat"><b>32</b><span>Workflow Breakdowns</span></div>
+        <div class="stat"><b>$0.065/s</b><span>480p Sample Mode API</span></div>
+        <div class="stat"><b>$0.25/s</b><span>1080p Final / 14d Upgrade</span></div>
+      </div>
+    </header>
+
+    <section class="controls">
+      <div class="search-row">
+        <input id="q" type="search" placeholder="Search prompts, creators (@handle), keywords (45s, anime, lip-sync, I2V, Seedance)..." />
+        <select id="srcFilter">
+          <option value="all">All Sources (227)</option>
+          <option value="original">Original Prompts (39)</option>
+          <option value="method">Workflow Breakdowns (32)</option>
+          <option value="excerpt">Showcases (156)</option>
+        </select>
+        <select id="langFilter">
+          <option value="all">All Languages</option>
+          <option value="en">English (EN)</option>
+          <option value="ja">Japanese (JA)</option>
+          <option value="zh">Chinese (ZH)</option>
+          <option value="ko">Korean (KO)</option>
+        </select>
+        <select id="sortBy">
+          <option value="default">Sort: Featured (Original First)</option>
+          <option value="likes">Sort: Most Liked</option>
+          <option value="views">Sort: Most Viewed</option>
+          <option value="duration">Sort: Longest Duration</option>
+        </select>
+      </div>
+      <div class="pills" id="catPills"></div>
+    </section>
+
+    <div class="meta-bar">
+      <span id="countLabel">Loading 227 cases...</span>
+      <span>Videos remain on X with original creators (linked, never re-hosted). Taxonomy &amp; JSON: CC BY 4.0.</span>
+    </div>
+
+    <main class="grid" id="grid"></main>
+
+    <footer>
+      Curated by <a href="https://apimodels.app">APIMODELS</a> ·
+      <a href="https://apimodels.app/kling-4-5-prompts">On-Site Gallery (7 Locales)</a> ·
+      <a href="https://apimodels.app/zh/kling-4-5-prompts">中文提示词库</a> ·
+      <a href="https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-preview-benchmark.html">Kling 4.5 Cost &amp; ffprobe Benchmark</a>
+    </footer>
+  </div>
+
+  <script>
+    let DATA = null;
+    let activeCat = 'all';
+
+    function esc(s) {
+      return String(s || '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+    }
+
+    function fmtNum(n) {
+      if (!n) return '0';
+      if (n >= 1e6) return (n / 1e6).toFixed(1) + 'M';
+      if (n >= 1e3) return (n / 1e3).toFixed(1) + 'K';
+      return String(n);
+    }
+
+    function renderPills() {
+      const el = document.getElementById('catPills');
+      const cats = [{ slug: 'all', nameEn: 'All Categories', count: DATA.entries.length }, ...DATA.categories];
+      el.innerHTML = cats.map(c =>
+        `<button class="pill ${activeCat === c.slug ? 'active' : ''}" data-cat="${c.slug}">${esc(c.nameEn)} (${c.count})</button>`
+      ).join('');
+      el.querySelectorAll('.pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeCat = btn.dataset.cat;
+          renderPills();
+          renderGrid();
+        });
+      });
+    }
+
+    function renderGrid() {
+      const q = document.getElementById('q').value.trim().toLowerCase();
+      const src = document.getElementById('srcFilter').value;
+      const lang = document.getElementById('langFilter').value;
+      const sort = document.getElementById('sortBy').value;
+
+      let items = DATA.entries.filter(e => {
+        if (activeCat !== 'all' && e.category !== activeCat) return false;
+        if (src !== 'all' && e.promptSource !== src) return false;
+        if (lang !== 'all' && e.lang !== lang) return false;
+        if (q) {
+          const hay = `${e.code} ${e.titleEn} ${e.titleZh} ${e.prompt} ${e.author} ${e.category}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (sort === 'likes') items = [...items].sort((a, b) => (b.likes || 0) - (a.likes || 0));
+      else if (sort === 'views') items = [...items].sort((a, b) => (b.views || 0) - (a.views || 0));
+      else if (sort === 'duration') items = [...items].sort((a, b) => (b.durationSec || 0) - (a.durationSec || 0));
+
+      document.getElementById('countLabel').textContent = `Showing ${items.length} of ${DATA.entries.length} Kling 4.5 Preview cases`;
+
+      const grid = document.getElementById('grid');
+      grid.innerHTML = items.map(e => {
+        const srcBadge = e.promptSource === 'original'
+          ? '<span class="badge orig">Original Prompt</span>'
+          : e.promptSource === 'method'
+            ? '<span class="badge method">Workflow</span>'
+            : '<span class="badge">Showcase</span>';
+        const dur = e.durationSec ? `${Math.round(e.durationSec)}s` : '';
+        return `
+          <article class="card" id="${esc(e.code)}">
+            <div class="media" data-video="${esc(e.videoUrl)}" data-poster="${esc(e.posterUrl || '')}" title="Click to play video">
+              ${e.posterUrl ? `<img loading="lazy" src="${esc(e.posterUrl)}" alt="${esc(e.titleEn)}" />` : ''}
+              <span class="play-badge">Play ${dur}</span>
+            </div>
+            <div class="body">
+              <div class="badges">
+                <span class="badge">${esc(e.code)}</span>
+                ${srcBadge}
+                <span class="badge">${esc(e.aspectRatio)}</span>
+                <span class="badge">${esc(e.lang.toUpperCase())}</span>
+              </div>
+              <h2 class="title">${esc(e.titleEn)}</h2>
+              <pre class="prompt">${esc(e.prompt)}</pre>
+              <div class="card-foot">
+                <span>
+                  <a href="${esc(e.sourceUrl)}" target="_blank" rel="noopener noreferrer nofollow ugc">${esc(e.author)} on X</a>
+                  · ${fmtNum(e.likes)} likes · ${fmtNum(e.views)} views
+                </span>
+                <button class="copy-btn" data-copy="${esc(e.code)}">Copy</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('.media').forEach(box => {
+        box.addEventListener('click', () => {
+          if (box.querySelector('video')) return;
+          const v = document.createElement('video');
+          v.src = box.dataset.video;
+          if (box.dataset.poster) v.poster = box.dataset.poster;
+          v.controls = true;
+          v.autoplay = true;
+          v.playsInline = true;
+          box.innerHTML = '';
+          box.appendChild(v);
+        });
+      });
+
+      grid.querySelectorAll('.copy-btn').forEach(btn => {
+        btn.addEventListener('click', async () => {
+          const code = btn.dataset.copy;
+          const entry = DATA.entries.find(x => x.code === code);
+          if (!entry) return;
+          try {
+            await navigator.clipboard.writeText(entry.prompt || '');
+            btn.textContent = 'Copied';
+            setTimeout(() => btn.textContent = 'Copy', 1400);
+          } catch (_) {}
+        });
+      });
+    }
+
+    fetch('./prompts.json')
+      .then(r => r.json())
+      .then(d => {
+        DATA = d;
+        renderPills();
+        renderGrid();
+      });
+
+    ['q', 'srcFilter', 'langFilter', 'sortBy'].forEach(id => {
+      document.getElementById(id).addEventListener('input', renderGrid);
+      document.getElementById(id).addEventListener('change', renderGrid);
+    });
+  </script>
+</body>
+</html>

@@ -7,6 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
 > **Languages:** **English** · [日本語](./README.ja.md) · [Português (BR)](./README.pt-BR.md) · [简体中文](./README.zh-CN.md)  
+> **NEW (2026-12-15) — 227 Kling 4.5 Preview X Prompts & Open Video Dataset (JSON + Markdown + Searchable Gallery):** **[apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-prompts/](https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-prompts/)** · **[Markdown Index](./kling-4-5-prompts/README.md)** · **[中文目录](./kling-4-5-prompts/README.zh-CN.md)** · **[Full 7-Locale Gallery on apimodels.app](https://apimodels.app/kling-4-5-prompts)**  
 > **NEW (2026-12-15) — Kling 4.5 Preview 45s Sample-to-1080p Batch Calculator & `ffprobe` Audit:** **[kling-4-5-preview-benchmark.html](https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-preview-benchmark.html)**  
 > **Live Interactive Credit-Expiry & Batch Episode Calculator:** **[apimodels.github.io/kling-4-0-studio-benchmarks](https://apimodels.github.io/kling-4-0-studio-benchmarks/)**
 
