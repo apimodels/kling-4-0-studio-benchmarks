@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Zero-dependency Python quickstart for Kling 4.5 Preview on APIMODELS.
+Zero-dependency Python quickstart for Kling 4.5 on APIMODELS.
 Demonstrates the two-stage Sample ($0.065/s 480p) -> 14-day draft_task_id 1080p Upgrade ($0.25/s) workflow.
 
 Usage:
@@ -51,7 +51,7 @@ def poll(task_id: str):
 
 
 def main():
-    p = argparse.ArgumentParser(description="Run Kling 4.5 Preview via APIMODELS")
+    p = argparse.ArgumentParser(description="Run Kling 4.5 via APIMODELS")
     p.add_argument("prompt", nargs="?", default="", help="Prompt text for 480p Sample or 1080p Final")
     p.add_argument("--duration", type=int, default=5, help="Duration in seconds (3..45)")
     p.add_argument("--mode", choices=["std", "pro"], default="std", help="std=480p Sample ($0.065/s), pro=1080p Final ($0.25/s)")

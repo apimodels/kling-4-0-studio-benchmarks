@@ -1,6 +1,6 @@
-# Kling 4.5 Preview 开源提示词与 X 实测视频合集（553 个案例）
+# Kling 4.5 开源提示词与 X 实测视频合集（553 个案例）
 
-收录整理自 X（Twitter）英/日/中/韩创作者的 **553 个去重 Kling 4.5 Preview 真实视频案例**：含 **116 条作者公开原提示词**、**82 条工作流拆解**与 **355 条高赞实测成片**。
+收录整理自 X（Twitter）英/日/中/韩创作者的 **553 个去重 Kling 4.5 真实视频案例**：含 **116 条作者公开原提示词**、**82 条工作流拆解**与 **355 条高赞实测成片**。
 
 - **在线可搜索静态库（GitHub Pages）**：https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-prompts/
 - **APIMODELS 中文提示词库**：https://apimodels.app/zh/kling-4-5-prompts
@@ -113,17 +113,17 @@
 | K45-444 | `excerpt` | `ja` | 9s | 16:9 | @poruru_ai | [日区创作者 @poruru_ai：45 秒长镜头与多切分镜（9s）](https://x.com/poruru_ai/status/2132522547430424952) |
 | K45-455 | `excerpt` | `en` | 45s | 16:9 | @itamkio | [Kling 4.5 45 秒长镜头与多切分镜（@itamkio · 45s）](https://x.com/itamkio/status/2131953461080027432) |
 | K45-462 | `excerpt` | `ja` | 45s | 16:9 | @ukopami | [日区创作者 @ukopami：45 秒长镜头与多切分镜（45s）](https://x.com/ukopami/status/2132566279815135330) |
-| K45-475 | `excerpt` | `zh` | 30s | 3:4 | @mmlong8 | [Kling 4.5 Preview（30s）](https://x.com/mmlong8/status/2132451551482720344) |
+| K45-475 | `excerpt` | `zh` | 30s | 3:4 | @mmlong8 | [Kling 4.5（30s）](https://x.com/mmlong8/status/2132451551482720344) |
 | K45-486 | `excerpt` | `en` | 45s | 1:1 | @yvstudio_ | [Kling 4.5 45 秒长镜头与多切分镜（@yvstudio_ · 45s）](https://x.com/yvstudio_/status/2132578138295255433) |
 | K45-487 | `excerpt` | `en` | 185s | 16:9 | @LightmodeIsha | [Kling 4.5 45 秒长镜头与多切分镜（@LightmodeIsha · 185s）](https://x.com/LightmodeIsha/status/2132521276896170115) |
 | K45-488 | `excerpt` | `en` | 45s | 16:9 | @vonelus | [Kling 4.5 45 秒长镜头与多切分镜（@vonelus · 45s）](https://x.com/vonelus/status/2132582894397001748) |
 | K45-490 | `excerpt` | `ja` | 45s | 16:9 | @kinopioai_ai | [日区创作者 @kinopioai_ai：45 秒长镜头与多切分镜（45s）](https://x.com/kinopioai_ai/status/2132514905777725464) |
-| K45-492 | `excerpt` | `zh` | 29s | 3:4 | @mmlong8 | [Kling 4.5 Preview（29s）](https://x.com/mmlong8/status/2131293205631246635) |
+| K45-492 | `excerpt` | `zh` | 29s | 3:4 | @mmlong8 | [Kling 4.5（29s）](https://x.com/mmlong8/status/2131293205631246635) |
 | K45-497 | `excerpt` | `en` | 25s | 16:9 | @HBCoop_ | [Kling 4.5 45 秒长镜头与多切分镜（@HBCoop_ · 25s）](https://x.com/HBCoop_/status/2132491898447392912) |
 | K45-500 | `excerpt` | `ja` | 45s | 16:9 | @tetumemo | [日区创作者 @tetumemo：45 秒长镜头与多切分镜（45s）](https://x.com/tetumemo/status/2132426643704824178) |
 | K45-501 | `excerpt` | `ja` | 41s | 16:9 | @bosusensei2 | [日区创作者 @bosusensei2：45 秒长镜头与多切分镜（41s）](https://x.com/bosusensei2/status/2132490947065946265) |
 | K45-504 | `excerpt` | `ja` | 46s | 16:9 | @FalconG_J | [日区创作者 @FalconG_J：45 秒长镜头与多切分镜（46s）](https://x.com/FalconG_J/status/2132092240499765450) |
-| K45-512 | `excerpt` | `zh` | 42s | 16:9 | @bbu66396115 | [Kling 4.5 Preview（42s）](https://x.com/bbu66396115/status/2132470001529737472) |
+| K45-512 | `excerpt` | `zh` | 42s | 16:9 | @bbu66396115 | [Kling 4.5（42s）](https://x.com/bbu66396115/status/2132470001529737472) |
 | K45-533 | `excerpt` | `tl` | 30s | 16:9 | @celsi_art | [Kling 4.5 45 秒长镜头与多切分镜（@celsi_art · 30s）](https://x.com/celsi_art/status/2132511867054809194) |
 | K45-535 | `excerpt` | `ja` | 35s | 16:9 | @double_burger_2 | [日区创作者 @double_burger_2：45 秒长镜头与多切分镜（35s）](https://x.com/double_burger_2/status/2132573591992418575) |
 | K45-537 | `excerpt` | `ko` | 45s | 16:9 | @NiramanaAI | [韩区创作者 @NiramanaAI：45 秒长镜头与多切分镜（45s）](https://x.com/NiramanaAI/status/2131628012898746647) |
@@ -177,7 +177,7 @@
 | K45-248 | `excerpt` | `ja` | 30s | 16:9 | @dave392750 | [日区创作者 @dave392750：电影运镜与动作特效（30s）](https://x.com/dave392750/status/2131688903170273295) |
 | K45-257 | `excerpt` | `en` | 14s | 9:16 | @AIwithSynthia | [Kling 4.5 电影运镜与动作特效（@AIwithSynthia · 14s）](https://x.com/AIwithSynthia/status/2132512547358335419) |
 | K45-260 | `excerpt` | `en` | 45s | 16:9 | @WuxiaRocks | [Kling 4.5 电影运镜与动作特效（@WuxiaRocks · 45s）](https://x.com/WuxiaRocks/status/2131636748774166987) |
-| K45-262 | `excerpt` | `zh` | 45s | 21:9 | @xiaohu | [Kling 4.5 Preview（45s）](https://x.com/xiaohu/status/2131362694494388585) |
+| K45-262 | `excerpt` | `zh` | 45s | 21:9 | @xiaohu | [Kling 4.5（45s）](https://x.com/xiaohu/status/2131362694494388585) |
 | K45-269 | `excerpt` | `en` | 45s | 16:9 | @felixsanzm | [Kling 4.5 电影运镜与动作特效（@felixsanzm · 45s）](https://x.com/felixsanzm/status/2131771843698630947) |
 | K45-272 | `excerpt` | `ja` | 23s | 16:9 | @onofumi_AI | [日区创作者 @onofumi_AI：电影运镜与动作特效（23s）](https://x.com/onofumi_AI/status/2131265906336796853) |
 | K45-278 | `excerpt` | `ja` | 46s | 16:9 | @Nokosu_kansoku | [日区创作者 @Nokosu_kansoku：电影运镜与动作特效（46s）](https://x.com/Nokosu_kansoku/status/2131901925570556329) |
@@ -197,16 +197,16 @@
 | K45-404 | `excerpt` | `en` | 15s | 16:9 | @mirali6is | [Kling 4.5 电影运镜与动作特效（@mirali6is · 15s）](https://x.com/mirali6is/status/2132515804881314234) |
 | K45-414 | `excerpt` | `ja` | 69s | 16:9 | @yarakashiyama_ | [日区创作者 @yarakashiyama_：电影运镜与动作特效（69s）](https://x.com/yarakashiyama_/status/2132585168032407958) |
 | K45-416 | `excerpt` | `ja` | 45s | 4:3 | @getkomusen | [日区创作者 @getkomusen：电影运镜与动作特效（45s）](https://x.com/getkomusen/status/2132581395377635630) |
-| K45-417 | `excerpt` | `zh` | 30s | 16:9 | @lanshu | [Kling 4.5 Preview 45s（30s）](https://x.com/lanshu/status/2132255865206092234) |
+| K45-417 | `excerpt` | `zh` | 30s | 16:9 | @lanshu | [Kling 4.5 45s（30s）](https://x.com/lanshu/status/2132255865206092234) |
 | K45-425 | `excerpt` | `ja` | 25s | 16:9 | @nbykos | [日区创作者 @nbykos：电影运镜与动作特效（25s）](https://x.com/nbykos/status/2132585191768232394) |
 | K45-434 | `excerpt` | `en` | 15s | 16:9 | @jji1jj | [Kling 4.5 电影运镜与动作特效（@jji1jj · 15s）](https://x.com/jji1jj/status/2132510392689869093) |
-| K45-450 | `excerpt` | `zh` | 15s | 9:16 | @mmlong8 | [Kling 4.5 Preview（15s）](https://x.com/mmlong8/status/2131406760749785491) |
+| K45-450 | `excerpt` | `zh` | 15s | 9:16 | @mmlong8 | [Kling 4.5（15s）](https://x.com/mmlong8/status/2131406760749785491) |
 | K45-463 | `excerpt` | `en` | 45s | 16:9 | @b1rkh0ff | [Kling 4.5 电影运镜与动作特效（@b1rkh0ff · 45s）](https://x.com/b1rkh0ff/status/2132582510374650235) |
 | K45-469 | `excerpt` | `en` | 44s | 16:9 | @ivnways | [Kling 4.5 电影运镜与动作特效（@ivnways · 44s）](https://x.com/ivnways/status/2132515172606460233) |
 | K45-472 | `excerpt` | `ja` | 15s | 16:9 | @applete77191758 | [日区创作者 @applete77191758：电影运镜与动作特效（15s）](https://x.com/applete77191758/status/2132497402846400946) |
 | K45-473 | `excerpt` | `ja` | 45s | 16:9 | @Mayone_Iz12 | [日区创作者 @Mayone_Iz12：电影运镜与动作特效（45s）](https://x.com/Mayone_Iz12/status/2132506373015691274) |
 | K45-478 | `excerpt` | `en` | 15s | 16:9 | @girlxid | [Kling 4.5 电影运镜与动作特效（@girlxid · 15s）](https://x.com/girlxid/status/2132506463390035983) |
-| K45-493 | `excerpt` | `zh` | 20s | 4:3 | @mmlong8 | [Kling 4.5 Preview（20s）](https://x.com/mmlong8/status/2131296798467879206) |
+| K45-493 | `excerpt` | `zh` | 20s | 4:3 | @mmlong8 | [Kling 4.5（20s）](https://x.com/mmlong8/status/2131296798467879206) |
 | K45-495 | `excerpt` | `ko` | 15s | 1:1 | @grrrr619 | [韩区创作者 @grrrr619：电影运镜与动作特效（15s）](https://x.com/grrrr619/status/2132330041929580633) |
 | K45-505 | `excerpt` | `en` | 15s | 16:9 | @Bisma7465 | [Kling 4.5 电影运镜与动作特效（@Bisma7465 · 15s）](https://x.com/Bisma7465/status/2132513071583080892) |
 | K45-517 | `excerpt` | `en` | 15s | 16:9 | @ai_anothony | [Kling 4.5 电影运镜与动作特效（@ai_anothony · 15s）](https://x.com/ai_anothony/status/2132512107057078553) |
@@ -237,7 +237,7 @@
 | K45-298 | `excerpt` | `ja` | 45s | 16:9 | @SSSS_CRYPTOMAN | [日区创作者 @SSSS_CRYPTOMAN：动漫与风格化动画（45s）](https://x.com/SSSS_CRYPTOMAN/status/2132025915878388020) |
 | K45-300 | `excerpt` | `ja` | 14s | 3:4 | @masukarasulove | [日区创作者 @masukarasulove：动漫与风格化动画（14s）](https://x.com/masukarasulove/status/2132435704206798862) |
 | K45-304 | `excerpt` | `ja` | 85s | 16:9 | @TechTalkNAVI | [日区创作者 @TechTalkNAVI：动漫与风格化动画（85s）](https://x.com/TechTalkNAVI/status/2132042278189642216) |
-| K45-337 | `excerpt` | `zh` | 32s | 16:9 | @happy20250912 | [45 ++Renoise Kling 4.5 Preview@renoiseai（32s）](https://x.com/happy20250912/status/2132487510727229754) |
+| K45-337 | `excerpt` | `zh` | 32s | 16:9 | @happy20250912 | [45 ++Renoise Kling 4.5@renoiseai（32s）](https://x.com/happy20250912/status/2132487510727229754) |
 | K45-347 | `excerpt` | `en` | 10s | 1:1 | @dyfwsammy | [Kling 4.5 动漫与风格化动画（@dyfwsammy · 10s）](https://x.com/dyfwsammy/status/2132520949283184941) |
 | K45-385 | `excerpt` | `zh` | 45s | 1:1 | @derek_wall90176 | [4.5 Priview（45s）](https://x.com/derek_wall90176/status/2131312225348723151) |
 | K45-392 | `excerpt` | `en` | 45s | 16:9 | @TechyTricksAI | [Kling 4.5 动漫与风格化动画（@TechyTricksAI · 45s）](https://x.com/TechyTricksAI/status/2132532390484463806) |
@@ -250,7 +250,7 @@
 | K45-456 | `excerpt` | `en` | 32s | 16:9 | @kwirk_ai | [Kling 4.5 动漫与风格化动画（@kwirk_ai · 32s）](https://x.com/kwirk_ai/status/2132513363611836520) |
 | K45-468 | `excerpt` | `ja` | 45s | 16:9 | @MoveHiro1219 | [日区创作者 @MoveHiro1219：动漫与风格化动画（45s）](https://x.com/MoveHiro1219/status/2132529329087353149) |
 | K45-489 | `excerpt` | `en` | 45s | 16:9 | @R8CH8Yang | [Kling 4.5 动漫与风格化动画（@R8CH8Yang · 45s）](https://x.com/R8CH8Yang/status/2132582720056565774) |
-| K45-502 | `excerpt` | `zh` | 30s | 3:4 | @AyccAI | [Kling 4.5 Preview（30s）](https://x.com/AyccAI/status/2132296019044134937) |
+| K45-502 | `excerpt` | `zh` | 30s | 3:4 | @AyccAI | [Kling 4.5（30s）](https://x.com/AyccAI/status/2132296019044134937) |
 | K45-508 | `excerpt` | `zh` | 15s | 16:9 | @0xCaib | [kling 4.5（15s）](https://x.com/0xCaib/status/2132521899423080537) |
 | K45-514 | `excerpt` | `ja` | 30s | 4:3 | @nanohana_hanana | [日区创作者 @nanohana_hanana：动漫与风格化动画（30s）](https://x.com/nanohana_hanana/status/2132495435734646943) |
 | K45-515 | `excerpt` | `zh` | 45s | 21:9 | @esrhengwu | [Kling 4.5 动漫与风格化动画实测（45s）](https://x.com/esrhengwu/status/2132518061173510460) |
@@ -291,7 +291,7 @@
 | K45-247 | `excerpt` | `en` | 45s | 4:3 | @MayorKingAI | [Kling 4.5 多语种对白与短剧（@MayorKingAI · 45s）](https://x.com/MayorKingAI/status/2132224524632658042) |
 | K45-249 | `excerpt` | `ja` | 45s | 16:9 | @boke_ai | [日区创作者 @boke_ai：多语种对白与短剧（45s）](https://x.com/boke_ai/status/2132287912515662115) |
 | K45-270 | `excerpt` | `en` | 15s | 16:9 | @AIwithWania | [Kling 4.5 多语种对白与短剧（@AIwithWania · 15s）](https://x.com/AIwithWania/status/2132506297849307406) |
-| K45-287 | `excerpt` | `zh` | 310s | 21:9 | @xiaohu | [Kling 4.5 Preview（310s）](https://x.com/xiaohu/status/2131625593888452885) |
+| K45-287 | `excerpt` | `zh` | 310s | 21:9 | @xiaohu | [Kling 4.5（310s）](https://x.com/xiaohu/status/2131625593888452885) |
 | K45-292 | `excerpt` | `en` | 12s | 16:9 | @john_my07 | [Kling 4.5 多语种对白与短剧（@john_my07 · 12s）](https://x.com/john_my07/status/2132507575845597536) |
 | K45-310 | `excerpt` | `ja` | 45s | 16:9 | @jizomae | [日区创作者 @jizomae：多语种对白与短剧（45s）](https://x.com/jizomae/status/2132242687067832374) |
 | K45-316 | `excerpt` | `en` | 15s | 16:9 | @Strength04_X | [Kling 4.5 多语种对白与短剧（@Strength04_X · 15s）](https://x.com/Strength04_X/status/2132511875715997741) |
@@ -302,10 +302,10 @@
 | K45-363 | `excerpt` | `en` | 30s | 16:9 | @BillyBoman_AI | [Kling 4.5 多语种对白与短剧（@BillyBoman_AI · 30s）](https://x.com/BillyBoman_AI/status/2131391249831846118) |
 | K45-376 | `excerpt` | `en` | 45s | 16:9 | @BillyBoman_AI | [Kling 4.5 多语种对白与短剧（@BillyBoman_AI · 45s）](https://x.com/BillyBoman_AI/status/2131419641683534125) |
 | K45-382 | `excerpt` | `en` | 45s | 21:9 | @ivnways | [Kling 4.5 多语种对白与短剧（@ivnways · 45s）](https://x.com/ivnways/status/2132502651413938526) |
-| K45-406 | `excerpt` | `zh` | 45s | 3:4 | @mmlong8 | [Kling 4.5 Preview @kling_ai（45s）](https://x.com/mmlong8/status/2131291660206432408) |
+| K45-406 | `excerpt` | `zh` | 45s | 3:4 | @mmlong8 | [Kling 4.5 @kling_ai（45s）](https://x.com/mmlong8/status/2131291660206432408) |
 | K45-421 | `excerpt` | `en` | 45s | 16:9 | @BillyBoman_AI | [Kling 4.5 多语种对白与短剧（@BillyBoman_AI · 45s）](https://x.com/BillyBoman_AI/status/2131390771420950752) |
 | K45-431 | `excerpt` | `en` | 20s | 16:9 | @Vivienn1145 | [Kling 4.5 多语种对白与短剧（@Vivienn1145 · 20s）](https://x.com/Vivienn1145/status/2132509867353182382) |
-| K45-447 | `excerpt` | `zh` | 6s | 16:9 | @tuturetom | [Kling 4.5 Preview OpenDesign（6s）](https://x.com/tuturetom/status/2132528509461635299) |
+| K45-447 | `excerpt` | `zh` | 6s | 16:9 | @tuturetom | [Kling 4.5 OpenDesign（6s）](https://x.com/tuturetom/status/2132528509461635299) |
 | K45-448 | `excerpt` | `es` | 101s | 16:9 | @jafivet | [Kling 4.5 多语种对白与短剧（@jafivet · 101s）](https://x.com/jafivet/status/2132447301675233290) |
 | K45-449 | `excerpt` | `en` | 45s | 16:9 | @opener_ai | [Kling 4.5 多语种对白与短剧（@opener_ai · 45s）](https://x.com/opener_ai/status/2132500518140535006) |
 | K45-452 | `excerpt` | `en` | 20s | 16:9 | @VictoriaBlddd | [Kling 4.5 多语种对白与短剧（@VictoriaBlddd · 20s）](https://x.com/VictoriaBlddd/status/2132511318888657338) |
@@ -344,7 +344,7 @@
 | K45-060 | `original` | `ja` | 30s | 1:1 | @tanabe_fragm | [日区创作者 @tanabe_fragm：商业广告与商品展示（30s）](https://x.com/tanabe_fragm/status/2131698571703730203) |
 | K45-069 | `original` | `en` | 45s | 16:9 | @Goodmanprotocol | [Kling 4.5 商业广告与商品展示（@Goodmanprotocol · 45s）](https://x.com/Goodmanprotocol/status/2132544359795146935) |
 | K45-070 | `original` | `ja` | 45s | 4:3 | @not_fukuda | [日区创作者 @not_fukuda：商业广告与商品展示（45s）](https://x.com/not_fukuda/status/2132037800031838630) |
-| K45-075 | `original` | `zh` | 45s | 3:4 | @OLDPANN | [Kling 4.5 Preview（45s）](https://x.com/OLDPANN/status/2131320189375627514) |
+| K45-075 | `original` | `zh` | 45s | 3:4 | @OLDPANN | [Kling 4.5（45s）](https://x.com/OLDPANN/status/2131320189375627514) |
 | K45-080 | `original` | `en` | 45s | 1:1 | @growthjmz | [Kling 4.5 商业广告与商品展示（@growthjmz · 45s）](https://x.com/growthjmz/status/2132522411799036290) |
 | K45-085 | `original` | `ja` | 45s | 16:9 | @akiyoshisan | [日区创作者 @akiyoshisan：商业广告与商品展示（45s）](https://x.com/akiyoshisan/status/2132401960242516136) |
 | K45-089 | `original` | `en` | 45s | 16:9 | @DataChaz | [Kling 4.5 商业广告与商品展示（@DataChaz · 45s）](https://x.com/DataChaz/status/2132573634372006237) |
@@ -426,7 +426,7 @@
 | K45-102 | `original` | `ja` | 35s | 1:1 | @SLT_OFFICIAL_JP | [日区创作者 @SLT_OFFICIAL_JP：图生视频与首尾帧实测（35s）](https://x.com/SLT_OFFICIAL_JP/status/2132367543390351774) |
 | K45-104 | `original` | `en` | 45s | 16:9 | @WanderingC76 | [Kling 4.5 图生视频与首尾帧实测（@WanderingC76 · 45s）](https://x.com/WanderingC76/status/2132107291407360241) |
 | K45-106 | `original` | `en` | 45s | 16:9 | @MartinSzerment | [Kling 4.5 图生视频与首尾帧实测（@MartinSzerment · 45s）](https://x.com/MartinSzerment/status/2132490122708787336) |
-| K45-109 | `original` | `zh` | 45s | 16:9 | @hbzanclub | [Kling 4.5 Preview early access（45s）](https://x.com/hbzanclub/status/2132370000564584808) |
+| K45-109 | `original` | `zh` | 45s | 16:9 | @hbzanclub | [Kling 4.5 early access（45s）](https://x.com/hbzanclub/status/2132370000564584808) |
 | K45-110 | `original` | `en` | 34s | 16:9 | @CurieuxExplorer | [Kling 4.5 图生视频与首尾帧实测（@CurieuxExplorer · 34s）](https://x.com/CurieuxExplorer/status/2132582651844346200) |
 | K45-111 | `original` | `en` | 45s | 1:1 | @artimindArt | [Kling 4.5 图生视频与首尾帧实测（@artimindArt · 45s）](https://x.com/artimindArt/status/2132574906759909530) |
 | K45-116 | `original` | `en` | 25s | 16:9 | @ForAllaNov | [Kling 4.5 图生视频与首尾帧实测（@ForAllaNov · 25s）](https://x.com/ForAllaNov/status/2132488530177986695) |
@@ -526,7 +526,7 @@
 | K45-427 | `excerpt` | `ja` | 15s | 1:1 | @szounft | [日区创作者 @szounft：图生视频与首尾帧实测（15s）](https://x.com/szounft/status/2132537952354074705) |
 | K45-428 | `excerpt` | `en` | 45s | 16:9 | @CurieuxExplorer | [Kling 4.5 图生视频与首尾帧实测（@CurieuxExplorer · 45s）](https://x.com/CurieuxExplorer/status/2132578193593037298) |
 | K45-429 | `excerpt` | `en` | 45s | 16:9 | @VxRender | [Kling 4.5 图生视频与首尾帧实测（@VxRender · 45s）](https://x.com/VxRender/status/2132583319216722395) |
-| K45-432 | `excerpt` | `zh` | 45s | 16:9 | @nanyuan0412 | [kling 4.5 preview v02（45s）](https://x.com/nanyuan0412/status/2132520492133122230) |
+| K45-432 | `excerpt` | `zh` | 45s | 16:9 | @nanyuan0412 | [kling 4.5 v02（45s）](https://x.com/nanyuan0412/status/2132520492133122230) |
 | K45-433 | `excerpt` | `zh` | 42s | 16:9 | @Juntaohello | [GPT6.3Astra（42s）](https://x.com/Juntaohello/status/2132510071439704259) |
 | K45-440 | `excerpt` | `en` | 45s | 16:9 | @crea_dei | [Kling 4.5 图生视频与首尾帧实测（@crea_dei · 45s）](https://x.com/crea_dei/status/2132578941353484728) |
 | K45-445 | `excerpt` | `en` | 32s | 1:1 | @annepando | [Kling 4.5 图生视频与首尾帧实测（@annepando · 32s）](https://x.com/annepando/status/2132573301583294480) |
@@ -548,7 +548,7 @@
 | K45-480 | `excerpt` | `en` | 45s | 16:9 | @miakasaackerman | [Kling 4.5 图生视频与首尾帧实测（@miakasaackerman · 45s）](https://x.com/miakasaackerman/status/2132579370661462386) |
 | K45-484 | `excerpt` | `en` | 22s | 4:3 | @shirawiggles | [Kling 4.5 图生视频与首尾帧实测（@shirawiggles · 22s）](https://x.com/shirawiggles/status/2132581787180130578) |
 | K45-494 | `excerpt` | `en` | 7s | 3:4 | @zioshere | [Kling 4.5 图生视频与首尾帧实测（@zioshere · 7s）](https://x.com/zioshere/status/2132404805154783359) |
-| K45-496 | `excerpt` | `zh` | 45s | 21:9 | @2cjxo | [Kling 4.5 preview 3D（45s）](https://x.com/2cjxo/status/2132045362919838158) |
+| K45-496 | `excerpt` | `zh` | 45s | 21:9 | @2cjxo | [Kling 4.5 3D（45s）](https://x.com/2cjxo/status/2132045362919838158) |
 | K45-498 | `excerpt` | `en` | 15s | 16:9 | @Aira368 | [Kling 4.5 图生视频与首尾帧实测（@Aira368 · 15s）](https://x.com/Aira368/status/2132504525772673306) |
 | K45-507 | `excerpt` | `zh` | 71s | 9:16 | @Liyuecuihbe | [1212AI（71s）](https://x.com/Liyuecuihbe/status/2131545575195881610) |
 | K45-511 | `excerpt` | `en` | 45s | 1:1 | @artimindArt | [Kling 4.5 图生视频与首尾帧实测（@artimindArt · 45s）](https://x.com/artimindArt/status/2132574023288594602) |
@@ -613,6 +613,6 @@
 | K45-470 | `excerpt` | `en` | 45s | 16:9 | @carolletta | [Kling 4.5 模型横评与社区对比（@carolletta · 45s）](https://x.com/carolletta/status/2132585708279742800) |
 | K45-483 | `excerpt` | `en` | 12s | 3:4 | @DJmarbo | [Kling 4.5 模型横评与社区对比（@DJmarbo · 12s）](https://x.com/DJmarbo/status/2131693490098897300) |
 | K45-509 | `excerpt` | `zh` | 19s | 16:9 | @JiangLiuer222 | [Kling 4.5（19s）](https://x.com/JiangLiuer222/status/2132106162430419329) |
-| K45-510 | `excerpt` | `zh` | 45s | 16:9 | @Jiro_Dev | [Kling 4.5 Preview（45s）](https://x.com/Jiro_Dev/status/2131396632856101076) |
+| K45-510 | `excerpt` | `zh` | 45s | 16:9 | @Jiro_Dev | [Kling 4.5（45s）](https://x.com/Jiro_Dev/status/2131396632856101076) |
 | K45-516 | `excerpt` | `zh` | 45s | 16:9 | @esrhengwu | [Kling4.5 2（45s）](https://x.com/esrhengwu/status/2132516595692167409) |
 | K45-524 | `excerpt` | `en` | 45s | 16:9 | @kate_osita_ | [Kling 4.5 模型横评与社区对比（@kate_osita_ · 45s）](https://x.com/kate_osita_/status/2132497107219366389) |

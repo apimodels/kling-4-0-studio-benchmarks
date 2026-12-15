@@ -1,7 +1,7 @@
-# Kling 4.5 Preview & Kling 4.0 按量计费成本计算器与 7 大批量视频生产管线（2026）
+# Kling 4.5 & Kling 4.0 按量计费成本计算器与 7 大批量视频生产管线（2026）
 
 > **Languages:** [English](./README.md) · [日本語](./README.ja.md) · [Português (BR)](./README.pt-BR.md) · **简体中文**  
-> **2026-12-15 上新 — Kling 4.5 Preview 45秒长片 & `$0.065/秒` 480p 样片转 1080p 省钱计算器:** **[kling-4-5-preview-benchmark.html](https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-preview-benchmark.html)** · **[深度 ffprobe 实测博文](https://apimodels.app/zh/blog/kling-4-5-preview-45s-sample-to-1080p-4k-api-guide)**  
+> **2026-12-15 上新 — Kling 4.5 45秒长片 & `$0.065/秒` 480p 样片转 1080p 省钱计算器:** **[kling-4-5-preview-benchmark.html](https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-preview-benchmark.html)** · **[深度 ffprobe 实测博文](https://apimodels.app/zh/blog/kling-4-5-preview-45s-sample-to-1080p-4k-api-guide)**  
 > **在线交互式订阅过期 vs 按量成本计算器:** **[apimodels.github.io/kling-4-0-studio-benchmarks](https://apimodels.github.io/kling-4-0-studio-benchmarks/)**
 
 提供 **Kling 全系 25 款视频/动作迁移/对口型/5分钟数字人模型** 在 **[APIMODELS](https://apimodels.app/zh)** 上的零依赖 Python 启动脚本、单集短剧与短视频批量成本测算，以及 **7 个高消耗开源视频生产渠道插件**（免月付订阅 31 天积分清零、免官方企业 API `$500` 预付资源包与 AK/SK JWT 签名，余额永不过期，失败任务 `$0.00` 计费）。

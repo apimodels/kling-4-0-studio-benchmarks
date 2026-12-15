@@ -1,4 +1,4 @@
-# Kling 4.5 Preview & Kling 4.0 Studio Benchmarks, Pay-As-You-Go Cost Calculator & 7 Batch Video Pipelines (2026)
+# Kling 4.5 & Kling 4.0 Studio Benchmarks, Pay-As-You-Go Cost Calculator & 7 Batch Video Pipelines (2026)
 
 [![Interactive Cost Calculator](https://img.shields.io/badge/Interactive%20Calculator-GitHub%20Pages-F5FF60)](https://apimodels.github.io/kling-4-0-studio-benchmarks/)
 [![Kling 4.5 Sample Calculator](https://img.shields.io/badge/Kling%204.5%20Preview-$0.065%2Fs%20Sample%20Calc-brightgreen)](https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-preview-benchmark.html)
@@ -7,8 +7,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
 > **Languages:** **English** · [日本語](./README.ja.md) · [Português (BR)](./README.pt-BR.md) · [简体中文](./README.zh-CN.md)  
-> **NEW (2026-12-15) — 553 Kling 4.5 Preview X Prompts & Open Video Dataset (JSON + Markdown + Searchable Gallery):** **[apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-prompts/](https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-prompts/)** · **[Markdown Index](./kling-4-5-prompts/README.md)** · **[中文目录](./kling-4-5-prompts/README.zh-CN.md)** · **[Full 7-Locale Gallery on apimodels.app](https://apimodels.app/kling-4-5-prompts)**  
-> **NEW (2026-12-15) — Kling 4.5 Preview 45s Sample-to-1080p Batch Calculator & `ffprobe` Audit:** **[kling-4-5-preview-benchmark.html](https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-preview-benchmark.html)**  
+> **NEW (2026-12-15) — 553 Kling 4.5 X Prompts & Open Video Dataset (JSON + Markdown + Searchable Gallery):** **[apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-prompts/](https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-prompts/)** · **[Markdown Index](./kling-4-5-prompts/README.md)** · **[中文目录](./kling-4-5-prompts/README.zh-CN.md)** · **[Full 7-Locale Gallery on apimodels.app](https://apimodels.app/kling-4-5-prompts)**  
+> **NEW (2026-12-15) — Kling 4.5 45s Sample-to-1080p Batch Calculator & `ffprobe` Audit:** **[kling-4-5-preview-benchmark.html](https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-preview-benchmark.html)**  
 > **Live Interactive Credit-Expiry & Batch Episode Calculator:** **[apimodels.github.io/kling-4-0-studio-benchmarks](https://apimodels.github.io/kling-4-0-studio-benchmarks/)**
 
 Open-source unit economics benchmarks, zero-dependency Python runners, and **7 turnkey high-consumption video production pipelines** for the **26-model Kling suite** (`kling-4.5-preview`, `kling-4.0`, `kling-4.0-flash`, `kling-3.0-turbo`, `kling-motion-control`, `kling-lip-sync`, `kling-avatar`, `kling-multi-elements`, `kling-custom-voice`, `kling-video-to-audio`, and `kling-image-4.0`) on **[APIMODELS](https://apimodels.app)**.
