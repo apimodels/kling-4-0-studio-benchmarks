@@ -7,6 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
 > **Languages:** **English** · [日本語](./README.ja.md) · [Português (BR)](./README.pt-BR.md) · [简体中文](./README.zh-CN.md)  
+> **NEW (2026-12-15) — Kling 4.5 vs HappyWan vs Seedance 2.5 (45s 3-Way Benchmark & Python Router):** **[apimodels.app/compare/kling-4-5-vs-happywan-vs-seedance-2-5](https://apimodels.app/compare/kling-4-5-vs-happywan-vs-seedance-2-5)** · **[Japan AI Anime Hub (202 Cases)](https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-anime-jp/)**  
 > **NEW (2026-12-15) — 553 Kling 4.5 X Prompts & Open Video Dataset (JSON + Markdown + Searchable Gallery):** **[apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-prompts/](https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-prompts/)** · **[Markdown Index](./kling-4-5-prompts/README.md)** · **[中文目录](./kling-4-5-prompts/README.zh-CN.md)** · **[Full 7-Locale Gallery on apimodels.app](https://apimodels.app/kling-4-5-prompts)**  
 > **NEW (2026-12-15) — Kling 4.5 45s Sample-to-1080p Batch Calculator & `ffprobe` Audit:** **[kling-4-5-preview-benchmark.html](https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-preview-benchmark.html)**  
 > **Live Interactive Credit-Expiry & Batch Episode Calculator:** **[apimodels.github.io/kling-4-0-studio-benchmarks](https://apimodels.github.io/kling-4-0-studio-benchmarks/)**
@@ -31,7 +32,7 @@ Open-source unit economics benchmarks, zero-dependency Python runners, and **7 t
 
 | Production Workflow | Model ID | APIMODELS Rate | Key Specs | Zero-Code Playground |
 |---|---|---:|---|---|
-| **45s Single-Shot Cinema & Sample-to-1080p** | `kling-4.5-preview` | **`$0.065 / s`** (480p Sample) · **`$0.25 / s`** (1080p) | 3–45s or `auto`, 52k-char scripts, first/last frame, 14-day `draft_task_id` -> 1080p (51s) | [apimodels.app/models/kling-4.5-preview](https://apimodels.app/models/kling-4.5-preview) |
+| **45s Single-Shot Cinema & Sample-to-1080p** | `kling-4.5` | **`$0.065 / s`** (480p Draft) · **`$0.25 / s`** (1080p) | 3–45s or `auto`, 52k-char scripts, first/last frame, 14-day `draft_task_id` -> 1080p (51s) | [apimodels.app/models/kling-4.5](https://apimodels.app/models/kling-4.5) |
 | **Cinema Keyframes & `@subject` / `@voice`** | `kling-4.0` | **`$0.157 / s`** (720p) · **`$0.235 / s`** (1080p) | Start-middle-end keyframes, multi-shot narrative, native audio | [apimodels.app/models/kling-4.0](https://apimodels.app/models/kling-4.0) |
 | **Fast 9:16 Social & Shorts Batch** | `kling-4.0-flash` | **`$0.094 / s`** (`$0.47` / 5s) | High-speed 720p keyframes & character consistency | [apimodels.app/models/kling-4.0-flash](https://apimodels.app/models/kling-4.0-flash) |
 | **High-Throughput Turbo Batch** | `kling-3.0-turbo` | **`$0.11 / s`** (720p) · **`$0.133 / s`** (1080p) | Fast I2V/T2V commercial clips | [apimodels.app/access/kling-api-pricing](https://apimodels.app/access/kling-api-pricing) |
@@ -53,7 +54,7 @@ Beyond standard `n8n` and `ComfyUI` nodes, we maintain dedicated open-source int
    Repo: [github.com/apimodels/moneyprinterturbo-kling](https://github.com/apimodels/moneyprinterturbo-kling) · Upstream PR: [harry0703/MoneyPrinterTurbo#1902](https://github.com/harry0703/MoneyPrinterTurbo/pull/1902) · Guide: [Faceless Shorts Pipeline](https://apimodels.app/blog/moneyprinterturbo-kling-ai-faceless-shorts-pipeline)
 3. **Toonflow AI Short-Drama Infinite Canvas (`toonflow-kling-provider`)** — Bun-VM-validated `v2.0.0` Media Provider for 60-episode vertical micro-dramas with character turnaround continuity, `getPrice`, and crash-safe `resumeTask`.  
    Repo: [github.com/apimodels/toonflow-kling-provider](https://github.com/apimodels/toonflow-kling-provider) · Guide: [60-Episode AI Short-Drama Guide](https://apimodels.app/blog/ai-short-drama-kling-4-0-toonflow-storyboard-guide)
-4. **Vercel AI SDK v7 `generateVideo` + Remotion React UGC Ads (`remotion-kling-starter` + `ai-sdk-provider@0.3.0`)** — Programmatically generate Kling B-roll + lip-synced hooks and compile 50+ localized React MP4 variants (`npx skills add apimodels/remotion-kling-starter`).  
+4. **Vercel AI SDK v7 `generateVideo` + Remotion React UGC Ads (`remotion-kling-starter` + `ai-sdk-provider@0.4.0`)** — Programmatically generate Kling 4.5 / 4.0 B-roll + lip-synced hooks and compile 50+ localized React MP4 variants (`npx skills add apimodels/remotion-kling-starter`).  
    Repos: [remotion-kling-starter](https://github.com/apimodels/remotion-kling-starter) · [ai-sdk-provider](https://github.com/apimodels/ai-sdk-provider) · Guide: [Vercel AI SDK + Remotion Pipeline](https://apimodels.app/blog/vercel-ai-sdk-remotion-kling-4-0-video-pipeline)
 5. **Activepieces & Dify Shopify E-Commerce Video Automation (`activepieces-piece-kling`)** — Trigger automatic 9:16 product reels and multilingual talking-avatar ads whenever a Shopify SKU or Airtable row updates.  
    Repo: [github.com/apimodels/activepieces-piece-kling](https://github.com/apimodels/activepieces-piece-kling) · Guide: [Automate Shopify Product Videos](https://apimodels.app/blog/automate-shopify-product-videos-kling-activepieces-dify)
