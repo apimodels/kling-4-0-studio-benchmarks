@@ -7,7 +7,7 @@
 
 ## 主要モデルの単価一覧（2026-12-15 検証）
 
-- **`kling-4.5-preview`（NEW）**：480p サンプル **`$0.065/秒`** ・ 1080p 本番＆`draft_task_id` 昇格 **`$0.25/秒`**（単発3〜45秒または `auto`、最大5.2万字絵コンテ脚本、14日以内51秒で1080p昇格、多テイク制作費 64% 削減） -> [Playground](https://apimodels.app/ja/models/kling-4.5-preview) · [バッチ試算ツール](https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-preview-benchmark.html)
+- **`kling-4.5-preview`（NEW）**：480p サンプル **`$0.065/秒`** ・ 1080p 本番＆`draft_task_id` 昇格 **`$0.25/秒`**（単発3〜45秒または `auto`、最大5.2万字絵コンテ脚本、14日以内51秒で1080p昇格、多テイク制作費 64% 削減） -> [Playground](https://apimodels.app/ja/models/kling-4.5) · [バッチ試算ツール](https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-preview-benchmark.html)
 - **`kling-4.0`**：720p **`$0.157/秒`** ・ 1080p **`$0.235/秒`**（始点・中間・終点キーフレーム、`@subject` / `@voice` 固定、公式API単価と同額で `$500` パック不要） -> [Playground](https://apimodels.app/ja/models/kling-4.0)
 - **`kling-4.0-flash`**：720p **`$0.094/秒`**（5秒ショート動画 `$0.47`） -> [Playground](https://apimodels.app/ja/models/kling-4.0-flash)
 - **`kling-motion-control` / `kling-3.0-motion-control`**：**`$0.06〜$0.15/秒`**（3〜30秒のダンス・全身＆表情モーション転写） -> [Playground](https://apimodels.app/ja/models/kling-motion-control)

@@ -7,12 +7,14 @@
 - **完整 JSON 数据集（CC BY 4.0）**：[prompts.json](../docs/kling-4-5-prompts/prompts.json)
 - **Python API 零依赖调用示例**：[run_kling45_prompt.py](./run_kling45_prompt.py)
 
-## APIMODELS 统一 API 计费一览（`kling-4.5-preview`）
+## APIMODELS 统一 API 计费一览（`kling-4.5` / `kling-4.5-preview`）
 
-| 模式 | 分辨率 | 单价 | 5 秒 | 15 秒 | 45 秒 | 说明 |
+创建端点：`POST https://api.apimodels.app/v1/video/generations` · 查询端点：`GET https://api.apimodels.app/v1/video/generations?task_id=<data.taskId>`（`data.state == "completed"` 时取 `data.resultUrls[0]`）。`kling-4.5` 与永久别名 `kling-4.5-preview` 指向同一模型。
+
+| 模式（参数写法） | 分辨率 | 单价 | 3 秒测试 | 15 秒 | 45 秒 | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 草稿试镜模式（480p Sample） | 480p（848x480） | `$0.065/秒` | `$0.325` | `$0.975` | `$2.925` | 快速验证分镜、口型与表演 |
-| 1080p 成片 / 14 天原帧升清（`draft_task_id`） | 1080p（1888x1072） | `$0.25/秒` | `$1.25` | `$3.75` | `$11.25` | 14 天内传草稿 taskId 严格原帧升清 |
+| 草稿试镜模式（`"resolution": "480p"`） | 480p（848x480） | `$0.065/秒` | `$0.195` | `$0.975` | `$2.925` | 快速验证分镜、口型与表演 |
+| 1080p 成片（`"resolution": "1080p"`）/ 14 天原帧升清（`"draft_task_id"`） | 1080p（1888x1072） | `$0.25/秒` | `$0.75` | `$3.75` | `$11.25` | 14 天内传本账号 480p 成功任务 `taskId` 原构图升清（单独计费） |
 | 失败或被拒任务 | 任意 | `$0.00` | `$0.00` | `$0.00` | `$0.00` | 失败自动不扣费 |
 
 ## 七大分类索引

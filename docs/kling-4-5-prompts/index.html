@@ -130,8 +130,8 @@
       </p>
       <div class="cta-row">
         <a class="btn primary" href="https://apimodels.app/kling-4-5-prompts">Open Full Multilingual Gallery on apimodels.app</a>
-        <a class="btn" href="https://apimodels.app/models/kling-4.5-preview">Try Kling 4.5 Playground</a>
-        <a class="btn" href="https://apimodels.app/docs/kling-4-5-preview">API Docs</a>
+        <a class="btn" href="https://apimodels.app/models/kling-4.5">Try Kling 4.5 (Preview) Playground</a>
+        <a class="btn" href="https://apimodels.app/docs/kling-4-5">API Docs (/docs/kling-4-5)</a>
         <a class="btn" href="./prompts.json" download>Download prompts.json (553 cases)</a>
         <a class="btn" href="https://github.com/apimodels/kling-4-0-studio-benchmarks/tree/main/kling-4-5-prompts">GitHub Markdown &amp; Python Starter</a>
       </div>
@@ -245,7 +245,11 @@
           : e.promptSource === 'method'
             ? '<span class="badge method">Workflow</span>'
             : '<span class="badge">Showcase</span>';
+        const durSec = Math.min(45, Math.max(3, Math.round(e.durationSec || 10)));
         const dur = e.durationSec ? `${Math.round(e.durationSec)}s` : '';
+        const draftCost = (durSec * 0.065).toFixed(3);
+        const hdCost = (durSec * 0.25).toFixed(2);
+        const playUrl = `https://apimodels.app/models/kling-4.5?prompt=${encodeURIComponent((e.prompt || '').slice(0, 1200))}&duration=${durSec}&aspect_ratio=${encodeURIComponent(e.aspectRatio || '16:9')}`;
         return `
           <article class="card" id="${esc(e.code)}">
             <div class="media" data-video="${esc(e.videoUrl)}" data-poster="${esc(e.posterUrl || '')}" title="Click to play video">
@@ -258,15 +262,20 @@
                 ${srcBadge}
                 <span class="badge">${esc(e.aspectRatio)}</span>
                 <span class="badge">${esc(e.lang.toUpperCase())}</span>
+                <span class="badge">480p $${draftCost} · 1080p $${hdCost}</span>
               </div>
               <h2 class="title">${esc(e.titleEn)}</h2>
               <pre class="prompt">${esc(e.prompt)}</pre>
               <div class="card-foot">
                 <span>
                   <a href="${esc(e.sourceUrl)}" target="_blank" rel="noopener noreferrer nofollow ugc">${esc(e.author)} on X</a>
-                  · ${fmtNum(e.likes)} likes · ${fmtNum(e.views)} views
+                  · ${fmtNum(e.likes)} likes
                 </span>
-                <button class="copy-btn" data-copy="${esc(e.code)}">Copy</button>
+                <span style="display:flex;gap:6px;flex-wrap:wrap;">
+                  <button class="copy-btn" data-copy="${esc(e.code)}">Copy Prompt</button>
+                  <button class="copy-btn" data-api="${esc(e.code)}">Copy API</button>
+                  <a class="copy-btn" href="${playUrl}" target="_blank" rel="noopener">Playground</a>
+                </span>
               </div>
             </div>
           </article>
@@ -287,7 +296,7 @@
         });
       });
 
-      grid.querySelectorAll('.copy-btn').forEach(btn => {
+      grid.querySelectorAll('[data-copy]').forEach(btn => {
         btn.addEventListener('click', async () => {
           const code = btn.dataset.copy;
           const entry = DATA.entries.find(x => x.code === code);
@@ -295,7 +304,28 @@
           try {
             await navigator.clipboard.writeText(entry.prompt || '');
             btn.textContent = 'Copied';
-            setTimeout(() => btn.textContent = 'Copy', 1400);
+            setTimeout(() => btn.textContent = 'Copy Prompt', 1400);
+          } catch (_) {}
+        });
+      });
+      grid.querySelectorAll('[data-api]').forEach(btn => {
+        btn.addEventListener('click', async () => {
+          const code = btn.dataset.api;
+          const entry = DATA.entries.find(x => x.code === code);
+          if (!entry) return;
+          const durSec = Math.min(45, Math.max(3, Math.round(entry.durationSec || 10)));
+          const payload = {
+            model: 'kling-4.5',
+            resolution: '480p',
+            duration: durSec,
+            aspect_ratio: entry.aspectRatio || '16:9',
+            prompt: entry.prompt || '',
+          };
+          const curl = `curl -X POST https://api.apimodels.app/v1/video/generations \\\n  -H "Authorization: Bearer $APIMODELS_API_KEY" \\\n  -H "Content-Type: application/json" \\\n  -d '${JSON.stringify(payload, null, 2).replace(/'/g, "'\\''")}'`;
+          try {
+            await navigator.clipboard.writeText(curl);
+            btn.textContent = 'Copied cURL';
+            setTimeout(() => btn.textContent = 'Copy API', 1400);
           } catch (_) {}
         });
       });

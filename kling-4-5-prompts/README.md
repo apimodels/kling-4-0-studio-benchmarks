@@ -8,12 +8,14 @@ Curated, deduplicated dataset of **553 real Kling 4.5 video cases** collected fr
 - **Chinese Index**: [README.zh-CN.md](./README.zh-CN.md)
 - **Runnable Python API Starter**: [run_kling45_prompt.py](./run_kling45_prompt.py)
 
-## API Pricing Summary (`kling-4.5-preview` on APIMODELS)
+## API Pricing & Schema Summary (`kling-4.5` / `kling-4.5-preview` on APIMODELS)
 
-| Mode | Resolution | Price | 5s | 15s | 45s | Notes |
+Endpoint: `POST https://api.apimodels.app/v1/video/generations` · Poll: `GET https://api.apimodels.app/v1/video/generations?task_id=<data.taskId>` (`data.state == "completed"`, MP4 at `data.resultUrls[0]`). Both `"model": "kling-4.5"` and permanent alias `"model": "kling-4.5-preview"` select the same model.
+
+| Mode (`resolution` / `draft_task_id`) | Output Spec | Price | 3s Probe | 15s | 45s | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| Sample Mode (`std`) | 480p (848x480) | `$0.065/s` | `$0.325` | `$0.975` | `$2.925` | Rapid multi-cut & acting iteration |
-| Final / 14-day `draft_task_id` Upgrade (`pro`) | 1080p (1888x1072) | `$0.25/s` | `$1.25` | `$3.75` | `$11.25` | Exact frame-lock upgrade from any 480p sample within 14 days |
+| 480p Sample Mode (`"resolution": "480p"`) | 480p (848x480, 24fps + 44.1kHz stereo) | `$0.065/s` | `$0.195` | `$0.975` | `$2.925` | Rapid multi-cut & acting iteration |
+| 1080p Final (`"resolution": "1080p"`) or 14-day Upgrade (`"draft_task_id": "<480p_taskId>"`) | 1080p (1888x1072, 24fps + 44.1kHz stereo) | `$0.25/s` | `$0.75` | `$3.75` | `$11.25` | Frame-locked 1080p upgrade from any completed 480p draft within 14 days (billed separately) |
 | Failed / Rejected Task | Any | `$0.00` | `$0.00` | `$0.00` | `$0.00` | Automatic $0 billing on failures |
 
 ## Category Breakdown
