@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Zero-dependency Python 3.9+ runner for Kling 4.5 (kling-4.5-preview) on APIMODELS:
-  1) 480p Sample Mode ($0.065/s, 3-45s or "auto", up to 52k ASCII / 22k CJK storyboard prompts)
+  1) 480p Sample Mode ($0.04165/s, 3-45s or "auto", up to 52k ASCII / 22k CJK storyboard prompts)
   2) 14-day draft_task_id promotion to frame-locked 1080p master ($0.25/s)
   3) Optional 4K UHD super-resolution chaining via FlashVSR (flashvsr)
 

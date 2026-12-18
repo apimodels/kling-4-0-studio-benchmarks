@@ -1,7 +1,7 @@
 # Kling 4.5 & Kling 4.0 Studio Benchmarks, Pay-As-You-Go Cost Calculator & 7 Batch Video Pipelines (2026)
 
 [![Interactive Cost Calculator](https://img.shields.io/badge/Interactive%20Calculator-GitHub%20Pages-F5FF60)](https://apimodels.github.io/kling-4-0-studio-benchmarks/)
-[![Kling 4.5 Sample Calculator](https://img.shields.io/badge/Kling%204.5%20Preview-$0.065%2Fs%20Sample%20Calc-brightgreen)](https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-preview-benchmark.html)
+[![Kling 4.5 Sample Calculator](https://img.shields.io/badge/Kling%204.5%20Preview-$0.04165%2Fs%20Sample%20Calc-brightgreen)](https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-preview-benchmark.html)
 [![Kling 26-Model Pricing Hub](https://img.shields.io/badge/Pricing%20Hub-apimodels.app-blue)](https://apimodels.app/access/kling-api-pricing)
 [![Creator MCP Studio](https://img.shields.io/badge/Creator%20MCP-apimodels.app%2Fmcp-purple)](https://apimodels.app/mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
@@ -34,7 +34,7 @@ Open-source unit economics benchmarks, zero-dependency Python runners, and **7 t
 
 | Production Workflow | Model ID | APIMODELS Rate | Key Specs | Zero-Code Playground |
 |---|---|---:|---|---|
-| **45s Single-Shot Cinema & Sample-to-1080p** | `kling-4.5` | **`$0.065 / s`** (480p Draft) · **`$0.25 / s`** (1080p) | 3–45s or `auto`, 52k-char scripts, first/last frame, 14-day `draft_task_id` -> 1080p (51s) | [apimodels.app/models/kling-4.5](https://apimodels.app/models/kling-4.5) |
+| **45s Single-Shot Cinema & Sample-to-1080p** | `kling-4.5` | **`$0.04165 / s`** (480p Draft) · **`$0.25 / s`** (1080p) | 3–45s or `auto`, 52k-char scripts, first/last frame, 14-day `draft_task_id` -> 1080p (51s) | [apimodels.app/models/kling-4.5](https://apimodels.app/models/kling-4.5) |
 | **Cinema Keyframes & `@subject` / `@voice`** | `kling-4.0` | **`$0.157 / s`** (720p) · **`$0.235 / s`** (1080p) | Start-middle-end keyframes, multi-shot narrative, native audio | [apimodels.app/models/kling-4.0](https://apimodels.app/models/kling-4.0) |
 | **Fast 9:16 Social & Shorts Batch** | `kling-4.0-flash` | **`$0.094 / s`** (`$0.47` / 5s) | High-speed 720p keyframes & character consistency | [apimodels.app/models/kling-4.0-flash](https://apimodels.app/models/kling-4.0-flash) |
 | **High-Throughput Turbo Batch** | `kling-3.0-turbo` | **`$0.11 / s`** (720p) · **`$0.133 / s`** (1080p) | Fast I2V/T2V commercial clips | [apimodels.app/access/kling-api-pricing](https://apimodels.app/access/kling-api-pricing) |
@@ -54,7 +54,7 @@ Beyond standard `n8n` and `ComfyUI` nodes, we maintain dedicated open-source int
    Repo: [github.com/apimodels/openwebui-kling-video](https://github.com/apimodels/openwebui-kling-video) · Guide: [Open WebUI Kling 4.0 Setup](https://apimodels.app/blog/open-webui-kling-4-0-video-generation-setup)
 2. **MoneyPrinterTurbo Generative 9:16 AI B-Roll (`moneyprinterturbo-kling` + Upstream PR `#1902`)** — Replaces repetitive Pexels stock clips with scene-matched 9:16 Kling 4.0 Flash (`$0.094/s`) and `$0.01/s` draft renders.  
    Repo: [github.com/apimodels/moneyprinterturbo-kling](https://github.com/apimodels/moneyprinterturbo-kling) · Upstream PR: [harry0703/MoneyPrinterTurbo#1902](https://github.com/harry0703/MoneyPrinterTurbo/pull/1902) · Guide: [Faceless Shorts Pipeline](https://apimodels.app/blog/moneyprinterturbo-kling-ai-faceless-shorts-pipeline)
-3. **Toonflow AI Short-Drama & Anime Infinite Canvas (`toonflow-kling-provider` `v3.0.0`)** — Bun-VM-validated `v3.0.0` Media Provider for 60-episode vertical micro-dramas and 2D anime episodes with **Kling 4.5 (`3–45s` + `$0.065/s` 480p draft -> `[upgrade:taskId]` 1080p master)**, character turnaround continuity, `getPrice`, and crash-safe `resumeTask`.  
+3. **Toonflow AI Short-Drama & Anime Infinite Canvas (`toonflow-kling-provider` `v3.0.0`)** — Bun-VM-validated `v3.0.0` Media Provider for 60-episode vertical micro-dramas and 2D anime episodes with **Kling 4.5 (`3–45s` + `$0.04165/s` 480p draft -> `[upgrade:taskId]` 1080p master)**, character turnaround continuity, `getPrice`, and crash-safe `resumeTask`.  
    Repo: [github.com/apimodels/toonflow-kling-provider](https://github.com/apimodels/toonflow-kling-provider) · Next.js SaaS Starter: [nextjs-kling-4-5-anime-saas-starter](https://github.com/apimodels/nextjs-kling-4-5-anime-saas-starter) · Guides: [60-Episode AI Short-Drama Guide](https://apimodels.app/blog/ai-short-drama-kling-4-0-toonflow-storyboard-guide) · [AI Anime Pipeline & SaaS Guide](https://apimodels.app/blog/build-ai-anime-pipeline-kling-4-5-api-mcp-guide)
 4. **Vercel AI SDK v7 `generateVideo` + Remotion React UGC Ads (`remotion-kling-starter` + `ai-sdk-provider@0.4.0`)** — Programmatically generate Kling 4.5 / 4.0 B-roll + lip-synced hooks and compile 50+ localized React MP4 variants (`npx skills add apimodels/remotion-kling-starter`).  
    Repos: [remotion-kling-starter](https://github.com/apimodels/remotion-kling-starter) · [ai-sdk-provider](https://github.com/apimodels/ai-sdk-provider) · Guide: [Vercel AI SDK + Remotion Pipeline](https://apimodels.app/blog/vercel-ai-sdk-remotion-kling-4-0-video-pipeline)

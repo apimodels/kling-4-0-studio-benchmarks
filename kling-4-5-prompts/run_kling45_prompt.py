@@ -4,14 +4,14 @@ Zero-dependency Python 3.9+ quickstart for Kling 4.5 (Kling 4.5 Preview) on APIM
 Verified against live production endpoint: POST / GET https://api.apimodels.app/v1/video/generations
 
 Supported workflows on model "kling-4.5" (permanent alias "kling-4.5-preview"):
-  1) Text-to-Video & 52k-char Storyboard (--resolution 480p at $0.065/s, or 1080p at $0.25/s)
+  1) Text-to-Video & 52k-char Storyboard (--resolution 480p at $0.04165/s, or 1080p at $0.16745/s)
   2) First-Frame / Last-Frame / Dual-Keyframe Image-to-Video (--first-frame, --last-frame)
   3) 14-day 480p Draft -> 1080p Final Upgrade (--upgrade-draft <completed_480p_taskId> at $0.25/s)
   4) Async Webhook notification (--callback-url https://your-app.example.com/webhooks/kling)
 
 Examples:
   export APIMODELS_API_KEY="sk-..."
-  # 3s 480p smoke test ($0.195, fits inside $0.20 trial or $10 prepaid balance)
+  # 3s 480p smoke test ($0.125, fits inside $0.20 trial or $10 prepaid balance)
   python3 run_kling45_prompt.py "2D anime swordsman draws blade under falling sakura" --duration 3 --resolution 480p
 
   # Image-to-Video with first frame + optional webhook
@@ -116,7 +116,7 @@ def main() -> None:
         "--resolution",
         choices=["480p", "1080p"],
         default="480p",
-        help="480p Sample Mode ($0.065/s) or 1080p HD Final ($0.25/s). Default: 480p",
+        help="480p Sample Mode ($0.04165/s) or 1080p HD Final ($0.16745/s). Default: 480p",
     )
     p.add_argument(
         "--duration",

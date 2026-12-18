@@ -14,7 +14,7 @@ Endpoint: `POST https://api.apimodels.app/v1/video/generations` · Poll: `GET ht
 
 | Mode (`resolution` / `draft_task_id`) | Output Spec | Price | 3s Probe | 15s | 45s | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 480p Sample Mode (`"resolution": "480p"`) | 480p (848x480, 24fps + 44.1kHz stereo) | `$0.065/s` | `$0.195` | `$0.975` | `$2.925` | Rapid multi-cut & acting iteration |
+| 480p Sample Mode (`"resolution": "480p"`) | 480p (848x480, 24fps + 44.1kHz stereo) | `$0.04165/s` | `$0.125` | `$0.625` | `$1.874` | Rapid multi-cut & acting iteration |
 | 1080p Final (`"resolution": "1080p"`) or 14-day Upgrade (`"draft_task_id": "<480p_taskId>"`) | 1080p (1888x1072, 24fps + 44.1kHz stereo) | `$0.25/s` | `$0.75` | `$3.75` | `$11.25` | Frame-locked 1080p upgrade from any completed 480p draft within 14 days (billed separately) |
 | Failed / Rejected Task | Any | `$0.00` | `$0.00` | `$0.00` | `$0.00` | Automatic $0 billing on failures |
 
